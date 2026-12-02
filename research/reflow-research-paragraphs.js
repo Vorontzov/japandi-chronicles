@@ -5,7 +5,7 @@ function reflow(html) {
   const strongLabel=s=>/^<strong>[\s\S]*<\/strong>$/.test(s)&&sentenceCount(s)===0;
   const block=s=>{const t=plain(s);return !t||/<(?:img|svg|button|input|select|textarea|br|a)\b/i.test(s)||strongLabel(s)||/^(?:Part\s+[IVXLCDM]+\b|Volume\s+[IVXLCDM]+\b|(?:ISBN|Source|Further reading|Read more|Original source label)\s*:|[\d]+\s*[.)]\s+|[•●▪◦]\s*|[-–]\s+|\[)/i.test(t)||/^[\d\s%+.,–-]+$/.test(t)||/\+\d+\s*$/.test(t)||/^[\w.-]+\.(?:com|org|net|co\.jp|dk|se|fi)(?:\+\d+)?\.?$/i.test(t)||/:\s*$/.test(t)};
   const prose=s=>{const t=plain(s),n=words(s);if(block(s)||!/[.!?]["'”’)]?$/.test(t)||n<5)return false;if(n<11&&/^(?:The|A|An)\s+\S+(?:\s+\S+){0,3}\s+(?:who|whose|with|of|for)\b/i.test(t)&&!/\b(?:is|are|was|were|has|have|had|can|could|will|would|does|did)\b/i.test(t))return false;return true};
-  const listItem=s=>{const t=plain(s);return !/<(?:a|img|svg|button)\b/i.test(s)&&!strongLabel(s)&&!/^Part\s+[IVXLCDM]+\b/i.test(t)&&!/\+\d+\s*$/.test(t)&&words(s)<=25&&!/:\s*$/.test(t)&&!/^\d+$/.test(t)&&(/^[•●▪◦]\s*/.test(t)||!/[.!?]["'”’)]?$/.test(t)||(!/\b(?:is|are|was|were|has|have|had|can|could|will|would|does|did|should|must|became|becomes|offers|provides|allows|requires|includes|included|suggests|shows|means|describes|explains|creates|created|develops|developed|helps|helped|remains|remained|represents|demonstrates|illustrates)\b/i.test(t)&&! /^(?:This|These|That|They|He|She|It|Understanding|Consider|Imagine|For example|In |By |At |When |If |Why |How )/i.test(t)&&sentenceCount(s)<=1))};
+  const listItem=s=>{const t=plain(s);return !/<(?:a|img|svg|button)\b/i.test(s)&&!strongLabel(s)&&!/^Part\s+[IVXLCDM]+\b/i.test(t)&&!/\+\d+\s*$/.test(t)&&words(s)<=25&&!/:\s*$/.test(t)&&!/^\d+$/.test(t)&&(/^[•●▪◦]\s*/.test(t)||!/[.!?]["'”’)]?$/.test(t)||(!/\b(?:is|are|was|were|has|have|had|can|could|will|would|does|did|should|must|became|becomes|offers|provides|allows|requires|includes|included|suggests|shows|means|describes|explains|creates|created|develops|developed|helps|helped|remains|remained|represents|demonstrates|illustrates)\b/i.test(t)&&! /^(?:This|These|That|They|He|She|It|Understanding|Consider|Imagine|For example|In |By |At |When |If |Why |How )/i.test(t)&&sentenceCount(s)<=1&&!/^(?:The (?:resulting|following|preceding|company|designer|chair|stool|object|project|design|collection)|A (?:designer|company)|An? (?:object|interior))\b/i.test(t)))};
   let merged=0,groups=0,lists=0,items=0;const beforeRuns=[],afterRuns=[];
   function groupProse(a){
     let i=0,out=[];
@@ -40,6 +40,7 @@ function reflow(html) {
       let first=/^[•●▪◦]\s*/.test(plain(a[i]))?i:i+1,j=first;
       while(j<a.length&&listItem(a[j])&&(!/^[•●▪◦]\s*/.test(plain(a[first]))||/^[•●▪◦]\s*/.test(plain(a[j]))))j++;
       if(j-first<3)continue;
+      if(/^(?:Conventional development|Collaborative development)$/i.test(plain(a[first])))continue;
       // Explicitly introduced short items only. Preserve original text (including bullet glyphs).
       out.push(groupProse(a.slice(start,first)));out.push('<ul class="research-list">'+a.slice(first,j).map(x=>"<li>"+x.replace(/^[•●▪◦]\s*/,"")+"</li>").join("")+"</ul>");lists++;items+=j-first;start=j;i=j-1
     }
