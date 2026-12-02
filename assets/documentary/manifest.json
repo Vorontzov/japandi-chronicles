@@ -66,12 +66,17 @@
     "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/George_Nakashima_House%2C_Finishing_Shop.JPG/1280px-George_Nakashima_House%2C_Finishing_Shop.JPG": "assets/documentary/ecd8b688169c5ddd1d2d7c2208a6b109ad3b77b1d314a7e478e40dd71db395e4.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg/1280px-160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg": "assets/documentary/fccc16af5bb736d81bf8695e582832bb8a1726f32aa869131512cac8fc01aab8.jpg"
   },
-  "remaining_remote_urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/4/44/Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg"
-  ],
-  "download_errors": {
-    "https://upload.wikimedia.org/wikipedia/commons/4/44/Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg": "unsupported or invalid image"
-  },
-  "complete": false,
-  "note": "Original downloads are exact bytes. Wikimedia previews may be resized locally from the same original. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
+  "remaining_remote_urls": [],
+  "download_errors": {},
+  "complete": true,
+  "note": "Original downloads are exact bytes. Wikimedia previews may be resized locally from the same original. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference. Complete refers to display and enlargement independence; one full-resolution original remains pending as recorded separately.",
+  "original_resolution_pending": [
+    {
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg",
+      "verified_preview_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg/960px-Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg",
+      "local_display_and_enlargement": "assets/documentary/2f748702a10b6b874cc989060f3ff51dd836f13bb18e08e1ced5c6705ea1635b.jpg",
+      "reason": "unsupported or invalid image",
+      "note": "The 960px version of the same photograph is saved and used for both display and enlargement. The full-resolution original has not been recovered."
+    }
+  ]
 }
