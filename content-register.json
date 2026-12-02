@@ -410,6 +410,36 @@
         "caption": "In Praise of Shadows : Vintage Classics Japanese Series | Apollo E-pood",
         "search": "https://www.google.com/search?tbm=isch&q=In+Praise+of+Shadows+%3A+Vintage+Classics+Japanese+Series+%7C+Apollo+E-pood"
       }
+    },
+    {
+      "part": 21,
+      "title": "Inside the Anatomy of Furniture",
+      "category": "Craft",
+      "file": "part-21.html",
+      "source_sections": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14"
+      ],
+      "word_count": 4051,
+      "research_supplement": "IV",
+      "status": "Foundation installment",
+      "image_reference": {
+        "caption": "Alvar Aalto's Stool 60",
+        "url": "assets/documentary/ae1f940417d9dae76e769ac794703eb5a732a8aa7638e85726b0854f11068394.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto._Stool_60.jpg"
+      }
     }
   ],
   "source_documents": {
@@ -3798,7 +3828,10 @@
   "coverage": {
     "numbered_sections_assigned": 131,
     "numbered_sections_expected": 131,
-    "roadmap_sections": 5
+    "roadmap_sections": 5,
+    "original_numbered_sections": 131,
+    "new_numbered_sections_published": 14,
+    "total_numbered_sections_assigned": 145
   },
   "additional_visual_references": [
     {
@@ -3846,5 +3879,173 @@
       "source": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto._Stool_60.jpg",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Alvar_Aalto._Stool_60.jpg/1920px-Alvar_Aalto._Stool_60.jpg"
     }
-  ]
+  ],
+  "new_research": {
+    "supplement": "IV",
+    "published_sections": [
+      {
+        "id": "D01",
+        "title": "How to read an object before trying to reproduce it",
+        "anchor": "part-21.html#d01"
+      },
+      {
+        "id": "D02",
+        "title": "The component vocabulary",
+        "anchor": "part-21.html#d02"
+      },
+      {
+        "id": "D03",
+        "title": "Support systems and the path of a load",
+        "anchor": "part-21.html#d03"
+      },
+      {
+        "id": "D04",
+        "title": "Leg and frame geometry",
+        "anchor": "part-21.html#d04"
+      },
+      {
+        "id": "D05",
+        "title": "The relationship between form and fabrication",
+        "anchor": "part-21.html#d05"
+      },
+      {
+        "id": "D06",
+        "title": "Connection grammar",
+        "anchor": "part-21.html#d06"
+      },
+      {
+        "id": "D07",
+        "title": "Cabinet fronts, edges and the hand",
+        "anchor": "part-21.html#d07"
+      },
+      {
+        "id": "D08",
+        "title": "Voids, rhythm and light",
+        "anchor": "part-21.html#d08"
+      },
+      {
+        "id": "D09",
+        "title": "Proportion, symmetry and repeated modules",
+        "anchor": "part-21.html#d09"
+      },
+      {
+        "id": "D10",
+        "title": "Material movement and compatibility",
+        "anchor": "part-21.html#d10"
+      },
+      {
+        "id": "D11",
+        "title": "The body, accessibility and testing",
+        "anchor": "part-21.html#d11"
+      },
+      {
+        "id": "D12",
+        "title": "A practical generative grammar",
+        "anchor": "part-21.html#d12"
+      },
+      {
+        "id": "D13",
+        "title": "Three design experiments for architectural millwork",
+        "anchor": "part-21.html#d13"
+      },
+      {
+        "id": "D14",
+        "title": "What remains in Supplement IV",
+        "anchor": "part-21.html#d14"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Artek: The L-leg collection",
+        "url": "https://www.artek.fi/en/collections/l-leg-collection"
+      },
+      {
+        "id": "S2",
+        "title": "Artek: Stool 60",
+        "url": "https://www.artek.fi/en/products/stool-60"
+      },
+      {
+        "id": "S3",
+        "title": "Yanagi Design Office: Butterfly Stool",
+        "url": "https://yanagi-design.or.jp/en/works_groups/5713/"
+      },
+      {
+        "id": "S4",
+        "title": "Museum of Modern Art: Butterfly Stool",
+        "url": "https://www.moma.org/collection/works/91749"
+      },
+      {
+        "id": "S5",
+        "title": "Carl Hansen & Søn: CH24 Wishbone Chair",
+        "url": "https://www.carlhansen.com/en/collection/chairs/dining-chairs/ch24"
+      },
+      {
+        "id": "S6",
+        "title": "Fredericia: Trinidad Chair, model 3398",
+        "url": "https://www.fredericia.com/product/trinidad-3398"
+      },
+      {
+        "id": "S7",
+        "title": "Maruni: Tako armchair, wooden seat",
+        "url": "https://www.maruni.com/en/product/tk_armchair_wooden_seat/"
+      },
+      {
+        "id": "S8",
+        "title": "Maruni: Tako collection",
+        "url": "https://www.maruni.com/en/product/concept/tako/"
+      },
+      {
+        "id": "S9",
+        "title": "M+: Murai Stool",
+        "url": "https://www.mplus.org.hk/en/collection/objects/murai-stool-2016452/"
+      },
+      {
+        "id": "S10",
+        "title": "MoMA: Reiko Tanabe, Stool",
+        "url": "https://www.moma.org/collection/works/4753"
+      },
+      {
+        "id": "S11",
+        "title": "USDA Forest Products Laboratory: Wood Handbook (2021)",
+        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+      },
+      {
+        "id": "S12",
+        "title": "Glass and Zelinka: Moisture relations and physical properties of wood",
+        "url": "https://research.fs.usda.gov/treesearch/62243"
+      },
+      {
+        "id": "S13",
+        "title": "Bergman: Drying and control of moisture content and dimensional changes",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      },
+      {
+        "id": "S14",
+        "title": "Blum: CLIP top BLUMOTION product program",
+        "url": "https://www.blum.com/us/en/products/hingesystems/clip-top-blumotion/programme/"
+      },
+      {
+        "id": "S15",
+        "title": "US Access Board: ADA Standards, Chapter 3",
+        "url": "https://www.access-board.gov/ada/chapter/ch03/"
+      },
+      {
+        "id": "S16",
+        "title": "US Access Board: ADA Standards, Chapter 9",
+        "url": "https://www.access-board.gov/ada/chapter/ch09/"
+      },
+      {
+        "id": "S17",
+        "title": "US Consumer Product Safety Commission: Clothing storage units",
+        "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Clothing-Storage-Units"
+      },
+      {
+        "id": "S18",
+        "title": "BIFMA: Standards descriptions",
+        "url": "https://www.bifma.org/page/StandardsShortDesc"
+      }
+    ],
+    "status": "Foundation published; dedicated component atlas and validation remain."
+  }
 }
