@@ -1,6 +1,7 @@
 name: Localize documentary images
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/localize-images.yml'
   workflow_dispatch:
@@ -12,110 +13,41 @@ concurrency:
 jobs:
   localize:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-      - name: Download and validate all displayed images
-        shell: bash
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image validation library
+        run: python -m pip install --quiet Pillow
+      - name: Validate archiver and recover missing images
         run: |
-          python -m pip install --quiet Pillow
+          python -m py_compile scripts/localize_images.py
           python - <<'PY'
-          import concurrent.futures, hashlib, html, io, json, pathlib, re, time, urllib.request
+          from scripts.localize_images import original_and_width, rewrite, referenced_urls, validate_image
           from PIL import Image
-          root = pathlib.Path('.')
-          dest = root / 'assets' / 'documentary'
-          base = 'https://vorontzov.github.io/japandi-chronicles/'
-          img = re.compile(r'<img\b[^>]*>', re.I)
-          attr = re.compile(r'(?<![\w-])(src|data-full|data-src|srcset)\s*=\s*(["\'])(.*?)\2', re.I|re.S)
-          meta = re.compile(r'<meta\b[^>]*>', re.I)
-          content = re.compile(r'(?<![\w-])content\s*=\s*(["\'])(.*?)\1', re.I|re.S)
-          remote = lambda s: s.startswith(('https://','http://'))
-          pages = {p:p.read_text(encoding='utf-8') for p in root.glob('*.html')}
-          urls = set()
-          def collect(tag):
-              for m in attr.finditer(tag):
-                  value = html.unescape(m.group(3))
-                  if m.group(1).lower() == 'srcset':
-                      for x in value.split(','):
-                          u = x.strip().split()[0] if x.strip() else ''
-                          if remote(u): urls.add(u)
-                  elif remote(value): urls.add(value)
-          def social(tag):
-              return bool(re.search(r'(?:property|name)\s*=\s*["\'](?:og:image|twitter:image)(?::url|:secure_url)?["\']',tag,re.I))
-          for page in pages.values():
-              for m in img.finditer(page): collect(m.group())
-              for m in meta.finditer(page):
-                  if social(m.group()):
-                      a=content.search(m.group())
-                      if a and remote(html.unescape(a.group(2))) and not html.unescape(a.group(2)).startswith(base): urls.add(html.unescape(a.group(2)))
-          print(f'Found {len(urls)} distinct external image URLs on {len(pages)} pages')
-          def fetch(url):
-              err=None
-              for attempt in range(4):
-                  try:
-                      req=urllib.request.Request(url,headers={'User-Agent':'JapandiChroniclesImageArchive/1.0 (https://github.com/Vorontzov/japandi-chronicles; documentary image preservation)'})
-                      with urllib.request.urlopen(req,timeout=60) as response:
-                          data=response.read(60*1024*1024+1)
-                      if len(data)>60*1024*1024: raise ValueError('file too large')
-                      with Image.open(io.BytesIO(data)) as im:
-                          fmt=im.format
-                          if im.width<16 or im.height<16: raise ValueError('invalid image dimensions')
-                          im.verify()
-                      ext={'JPEG':'.jpg','PNG':'.png','WEBP':'.webp','GIF':'.gif','TIFF':'.tif'}.get(fmt)
-                      if not ext: raise ValueError('unsupported image format '+str(fmt))
-                      return url,data,ext
-                  except Exception as e:
-                      err=e
-                      time.sleep(2**attempt)
-              raise RuntimeError(f'{url}: {err}')
-          results={}; errors=[]
-          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-              futures={pool.submit(fetch,u):u for u in sorted(urls)}
-              for f in concurrent.futures.as_completed(futures):
-                  try:
-                      url,data,ext=f.result()
-                      results[url]=(data,ext)
-                      print('Downloaded',url,len(data),flush=True)
-                  except Exception as e: errors.append(str(e));print('FAILED',e,flush=True)
-          if errors: raise SystemExit('No changes saved: '+str(len(errors))+' image download(s) failed.')
-          dest.mkdir(parents=True,exist_ok=True)
-          mapping={}
-          for url,(data,ext) in sorted(results.items()):
-              name=hashlib.sha256(data).hexdigest()[:24]+ext
-              p=dest/name
-              p.write_bytes(data)
-              mapping[url]=p.as_posix()
-          def rewrite(tag):
-              def replace(m):
-                  name,q,value=m.groups()
-                  value=html.unescape(value)
-                  if name.lower()=='srcset':
-                      parts=[]
-                      for x in value.split(','):
-                          fields=x.strip().split()
-                          if fields: parts.append(' '.join([mapping.get(fields[0],fields[0])]+fields[1:]))
-                      new=', '.join(parts)
-                  else: new=mapping.get(value,value)
-                  return name+'='+q+html.escape(new,quote=True)+q
-              return attr.sub(replace,tag)
-          def rewrite_meta(tag):
-              if not social(tag): return tag
-              def sub(m):
-                  q,value=m.groups()
-                  u=html.unescape(value)
-                  return 'content='+q+html.escape(base+mapping[u] if u in mapping else u,quote=True)+q
-              return content.sub(sub,tag)
-          for p,s in pages.items():
-              new=meta.sub(lambda m:rewrite_meta(m.group()),img.sub(lambda m:rewrite(m.group()),s))
-              for m in img.finditer(new):
-                  for a in attr.finditer(m.group()):
-                      value=html.unescape(a.group(3))
-                      if re.search(r'https?://',value): raise SystemExit('Remote image remains in '+str(p))
-              if new!=s: p.write_text(new,encoding='utf-8')
-          (dest/'manifest.json').write_text(json.dumps(mapping,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-          print(f'Validated {len(mapping)} URLs; {len(set(mapping.values()))} distinct local files.')
+          import io
+          u = 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Finn_Juhl_House_interior.jpg/1280px-Finn_Juhl_House_interior.jpg'
+          full = 'https://upload.wikimedia.org/wikipedia/commons/7/7b/Finn_Juhl_House_interior.jpg'
+          source = 'https://commons.wikimedia.org/wiki/File:Finn_Juhl_House_interior.jpg'
+          assert original_and_width(u) == (full, 1280)
+          page = f'<meta property="og:image" content="{u}"><img src="{u}" data-full="{full}" data-source="{source}"><a href="{full}">Original source</a>'
+          assert referenced_urls({'test':page}) == {u, full}
+          out = rewrite(page, {u:'assets/documentary/preview.jpg',full:'assets/documentary/original.jpg'})
+          assert not referenced_urls({'test':out})
+          assert f'data-source="{source}"' in out and f'href="{full}"' in out
+          assert 'data-full="assets/documentary/original.jpg"' in out
+          sample = io.BytesIO()
+          Image.new('RGB',(32,32)).save(sample,'PNG')
+          assert validate_image(sample.getvalue()) == ('PNG',32,32)
+          print('Offline image URL and attribution preservation tests passed')
           PY
-      - name: Commit images and updated HTML
+          python scripts/localize_images.py
+      - name: Commit recovered images and updated references
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -123,6 +55,18 @@ jobs:
           if git diff --cached --quiet; then
             echo "No image changes required"
           else
-            git commit -m "Store documentary images locally and remove external image dependencies"
-            git push origin HEAD:${GITHUB_REF_NAME}
+            git commit -m "Archive verified documentary images and update local references"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
+      - name: Report remaining image dependencies
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          m=json.loads(Path('assets/documentary/manifest.json').read_text())
+          if m['complete']:
+              print('COMPLETE: no remote displayed image URLs remain.')
+          else:
+              print('PARTIAL: saved valid files; remote URLs remaining:',len(m['remaining_remote_urls']))
+          PY
