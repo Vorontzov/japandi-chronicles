@@ -1,0 +1,625 @@
+{
+  "edition": "Documentary image edition",
+  "images": {
+    "vase": {
+      "title": "Royal Copenhagen vase with Japanese wild carp, 1887–1888",
+      "credit": "Daderot, Bröhan Museum, Berlin, photograph 2014",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Vase_with_Japanese_wild_carp%2C_form_by_Arnold_Emil_Krog_and_Soren_Bech_Jacobsen%2C_1887%2C_decor_by_August_F._Hallin%2C_1888%2C_Konigliche_Porzellanmanufaktur_Kopenhagen%2C_porcelain_-_Br%C3%B6han_Museum%2C_Berlin_-_DSC04071.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Vase_with_Japanese_wild_carp%2C_form_by_Arnold_Emil_Krog_and_Soren_Bech_Jacobsen%2C_1887%2C_decor_by_August_F._Hallin%2C_1888%2C_Konigliche_Porzellanmanufaktur_Kopenhagen%2C_porcelain_-_Br%C3%B6han_Museum%2C_Berlin_-_DSC04071.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vase_with_Japanese_wild_carp%2C_form_by_Arnold_Emil_Krog_and_Soren_Bech_Jacobsen%2C_1887%2C_decor_by_August_F._Hallin%2C_1888%2C_Konigliche_Porzellanmanufaktur_Kopenhagen%2C_porcelain_-_Br%C3%B6han_Museum%2C_Berlin_-_DSC04071.JPG/960px-Vase_with_Japanese_wild_carp%2C_form_by_Arnold_Emil_Krog_and_Soren_Bech_Jacobsen%2C_1887%2C_decor_by_August_F._Hallin%2C_1888%2C_Konigliche_Porzellanmanufaktur_Kopenhagen%2C_porcelain_-_Br%C3%B6han_Museum%2C_Berlin_-_DSC04071.JPG"
+    },
+    "katsura": {
+      "title": "Shōkin-tei teahouse, Katsura Imperial Villa, circa 1963",
+      "credit": "Sherwin John Carlquist / Botanical Research Institute of Texas / DPLA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:(Sh%C5%8Dkin-tei_interior_view_in_Katsura_Imperial_Villa%2C_Japan)_-_DPLA_-_77d770a446b47243a33147c61b107151.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/(Sh%C5%8Dkin-tei_interior_view_in_Katsura_Imperial_Villa%2C_Japan)_-_DPLA_-_77d770a446b47243a33147c61b107151.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/(Sh%C5%8Dkin-tei_interior_view_in_Katsura_Imperial_Villa%2C_Japan)_-_DPLA_-_77d770a446b47243a33147c61b107151.jpg"
+    },
+    "garden": {
+      "title": "Garden at Katsura Imperial Villa, Kyoto, 1977",
+      "credit": "Odd Roar Aalborg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:The_garden_around_the_Katsura_Rikyu_Imperial_Villa_in_Kyoto%2C_Japan.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/The_garden_around_the_Katsura_Rikyu_Imperial_Villa_in_Kyoto%2C_Japan.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_garden_around_the_Katsura_Rikyu_Imperial_Villa_in_Kyoto%2C_Japan.jpg/1280px-The_garden_around_the_Katsura_Rikyu_Imperial_Villa_in_Kyoto%2C_Japan.jpg"
+    },
+    "home": {
+      "title": "Interior of Finn Juhl's house, Ordrup, 2016",
+      "credit": "John Lord",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Finn_Juhl_House_interior.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Finn_Juhl_House_interior.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Finn_Juhl_House_interior.jpg/1280px-Finn_Juhl_House_interior.jpg"
+    },
+    "larsson": {
+      "title": "Carl Larsson, Flowers on the Windowsill, 1894",
+      "credit": "Carl Larsson / Nationalmuseum",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Blomsterf%C3%B6nstret_av_Carl_Larsson_1894.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Blomsterf%C3%B6nstret_av_Carl_Larsson_1894.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Blomsterf%C3%B6nstret_av_Carl_Larsson_1894.jpg/1280px-Blomsterf%C3%B6nstret_av_Carl_Larsson_1894.jpg"
+    },
+    "moon": {
+      "title": "Korean Joseon moon jar, 1650–1750, Asian Art Museum",
+      "credit": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg/960px-Moon_jar%2C_Korea%2C_Joseon_dynasty%2C_1650-1750%2C_porcelain_with_clear_glaze%2C_Asian_Art_Museum_SF_-_DSC08709.jpg"
+    },
+    "shaker": {
+      "title": "Shaker maple side chair, 1840–1860, accession 66.10.5",
+      "credit": "The Metropolitan Museum of Art, Friends of the American Wing Fund, 1966",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Side_Chair_MET_DP263984.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Side_Chair_MET_DP263984.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Side_Chair_MET_DP263984.jpg/960px-Side_Chair_MET_DP263984.jpg"
+    },
+    "shofuso": {
+      "title": "Shofuso Japanese House and Garden, Philadelphia, 2010",
+      "credit": "Frederikto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Shofuso_Japanese_House_and_Garden.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Shofuso_Japanese_House_and_Garden.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Shofuso_Japanese_House_and_Garden.jpg"
+    },
+    "plan": {
+      "title": "Katsura Imperial Villa layout, modern plan drawn in 2014",
+      "credit": "Fraxinus2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Katsura-Plan.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Katsura-Plan.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Katsura-Plan.jpg/960px-Katsura-Plan.jpg"
+    },
+    "church": {
+      "title": "Tadao Ando's Church of the Light, photographed 2013",
+      "credit": "Chun-Hung Eric Cheng",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Light.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Church_of_the_Light.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Church_of_the_Light.jpg/1280px-Church_of_the_Light.jpg"
+    },
+    "safari": {
+      "title": "Kaare Klint's Safari Chair, designed 1933",
+      "credit": "Nasjonalmuseet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Safari_chair_Kaare_Klint.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Safari_chair_Kaare_Klint.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Safari_chair_Kaare_Klint.jpg/960px-Safari_chair_Kaare_Klint.jpg"
+    },
+    "round": {
+      "title": "Hans J. Wegner's Round Chair",
+      "credit": "Nasjonalmuseet / Frode Larsen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hans_Wegner_Round_Chair.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hans_Wegner_Round_Chair.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Hans_Wegner_Round_Chair.jpg/960px-Hans_Wegner_Round_Chair.jpg"
+    },
+    "wishbone": {
+      "title": "Hans J. Wegner's Wishbone Chair",
+      "credit": "Nasjonalmuseet / Frode Larsen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hans_J_Wegner_Wishbone_Chair.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Hans_J_Wegner_Wishbone_Chair.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Hans_J_Wegner_Wishbone_Chair.jpg/960px-Hans_J_Wegner_Wishbone_Chair.jpg"
+    },
+    "vodder": {
+      "title": "Finn Juhl armchair, 1945, manufactured by Niels Vodder",
+      "credit": "Nasjonalmuseet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Armchair_by_Finn_Juhl.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Armchair_by_Finn_Juhl.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Armchair_by_Finn_Juhl.jpg/960px-Armchair_by_Finn_Juhl.jpg"
+    },
+    "chieftain": {
+      "title": "Finn Juhl's Chieftain Chair at a Scandinavian furniture exhibition, 2012",
+      "credit": "Hyeon Kim",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Finn_Juhl_-_Chieftain_chair.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Finn_Juhl_-_Chieftain_chair.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Finn_Juhl_-_Chieftain_chair.jpg/1280px-Finn_Juhl_-_Chieftain_chair.jpg"
+    },
+    "factory": {
+      "title": "Artek Stool 60 production, 1937",
+      "credit": "Artek; historic photograph, public-domain designation on source record",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Artek_Stool.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Artek_Stool.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Artek_Stool.jpg"
+    },
+    "stool": {
+      "title": "Alvar Aalto's Stool 60, designed 1933, photographed at Millesgården in 2026",
+      "credit": "Gotogo",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto._Stool_60.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Alvar_Aalto._Stool_60.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Alvar_Aalto._Stool_60.jpg/960px-Alvar_Aalto._Stool_60.jpg"
+    },
+    "butterfly": {
+      "title": "Sōri Yanagi's Butterfly Stool, photographed in Munich, 2010",
+      "credit": "tomislav medak",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tabouret_Butterfly_(4958243953).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tabouret_Butterfly_(4958243953).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Tabouret_Butterfly_(4958243953).jpg/1280px-Tabouret_Butterfly_(4958243953).jpg"
+    },
+    "monti": {
+      "title": "Historical photograph of the 1957 Milan Triennale, from the Butterfly Stool category",
+      "credit": "Paolo Monti / BEIC / Civico Archivio Fotografico, Milan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Milano%2C_1957)_-_BEIC_6365787.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Paolo_Monti_-_Servizio_fotografico_(Milano%2C_1957)_-_BEIC_6365787.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Paolo_Monti_-_Servizio_fotografico_(Milano%2C_1957)_-_BEIC_6365787.jpg"
+    },
+    "lamino": {
+      "title": "Yngve Ekström with his Lamino chair, circa 1960",
+      "credit": "Ekström private archive, permission from Brita-Lena Ekström",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Y_Ekstroem_Lamino.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Y_Ekstroem_Lamino.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Y_Ekstroem_Lamino.jpg"
+    },
+    "egg": {
+      "title": "Nanna Ditzel's Hanging Egg Chair, photographed 2017",
+      "credit": "Laylahipo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanging_Egg_Chair_.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Hanging_Egg_Chair_.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Hanging_Egg_Chair_.jpg"
+    },
+    "nakashima": {
+      "title": "George Nakashima's Conoid chair, New Hope, 1988, at the Art Institute of Chicago",
+      "credit": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:George_nakashima%2C_sedia_conoide%2C_new_hope_PA_1988.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/George_nakashima%2C_sedia_conoide%2C_new_hope_PA_1988.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/George_nakashima%2C_sedia_conoide%2C_new_hope_PA_1988.jpg/960px-George_nakashima%2C_sedia_conoide%2C_new_hope_PA_1988.jpg"
+    },
+    "shop": {
+      "title": "Finishing shop at George Nakashima's workshop, Pennsylvania, 2012",
+      "credit": "Shuvaev",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:George_Nakashima_House%2C_Finishing_Shop.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/George_Nakashima_House%2C_Finishing_Shop.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/George_Nakashima_House%2C_Finishing_Shop.JPG/1280px-George_Nakashima_House%2C_Finishing_Shop.JPG"
+    },
+    "kumiko": {
+      "title": "Examples of geometric Japanese kumiko latticework",
+      "credit": "Sergei Sarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kumiko.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kumiko.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Kumiko.jpg/1280px-Kumiko.jpg"
+    },
+    "plane": {
+      "title": "Japanese handplane (kanna) with wood shavings, studio of Teresa Audet",
+      "credit": "Terasaface",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_handplane_(kanna)_with_wood_shavings.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Japanese_handplane_(kanna)_with_wood_shavings.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Japanese_handplane_(kanna)_with_wood_shavings.jpg/960px-Japanese_handplane_(kanna)_with_wood_shavings.jpg"
+    },
+    "tools": {
+      "title": "Takenaka Carpentry Tools Museum, Kobe, 2016",
+      "credit": "663highland",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg/1280px-160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg"
+    },
+    "muji": {
+      "title": "MUJI wall-mounted CD players, New York, 2010",
+      "credit": "Gwern; public-domain dedication, source version cropped by Atlasowa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Muji_NYC_inside_CD_players.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Muji_NYC_inside_CD_players.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Muji_NYC_inside_CD_players.jpg/960px-Muji_NYC_inside_CD_players.jpg"
+    },
+    "trolley": {
+      "title": "Alvar Aalto's tea trolley, photographed at Millesgården, 2026",
+      "credit": "Gotogo",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tea_trolley_by_Alvar_Aalto.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tea_trolley_by_Alvar_Aalto.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tea_trolley_by_Alvar_Aalto.jpg/1280px-Tea_trolley_by_Alvar_Aalto.jpg"
+    },
+    "roses": {
+      "title": "Shirō Kuramata's Miss Blanche chair, photographed 2021",
+      "credit": "Jl FilpoC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Miss_Blanche%2C_Shir%C5%8D_Kuramata.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Miss_Blanche%2C_Shir%C5%8D_Kuramata.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Miss_Blanche%2C_Shir%C5%8D_Kuramata.jpg"
+    },
+    "hammershoi": {
+      "title": "Vilhelm Hammershøi, Interior, Tate collection",
+      "credit": "Vilhelm Hammershøi / Tate",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hammershoi%2C_Interieur.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Hammershoi%2C_Interieur.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Hammershoi%2C_Interieur.jpg"
+    },
+    "pine": {
+      "title": "Hasegawa Tōhaku, Pine Trees, right-hand screen",
+      "credit": "Hasegawa Tōhaku / Tokyo National Museum",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_right_hand_screen.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_right_hand_screen.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_right_hand_screen.jpg/1280px-Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_right_hand_screen.jpg"
+    },
+    "leklint": {
+      "title": "Le Klint wall lamp in Arne Jacobsen's Villa Sørensen, photographed 2010",
+      "credit": "seier+seier",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Arne_Jacobsen_villa_-_Le_Klint_lamp.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Arne_Jacobsen_villa_-_Le_Klint_lamp.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Arne_Jacobsen_villa_-_Le_Klint_lamp.jpg/960px-Arne_Jacobsen_villa_-_Le_Klint_lamp.jpg"
+    },
+    "akari": {
+      "title": "Akari light sculptures at the Noguchi Museum, 2025",
+      "credit": "Heartleafphilodendron",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Akari_light_sculptures.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Akari_light_sculptures.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Akari_light_sculptures.png/960px-Akari_light_sculptures.png"
+    },
+    "arita": {
+      "title": "Arita Kakiemon floral-shaped bowl, circa 1675–1725",
+      "credit": "Art Institute of Chicago, Gift of The Orientals, 1934.98",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:1934.98_-_Arita_Ware_Kakiemon_Floral-shaped_Bowl.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/1934.98_-_Arita_Ware_Kakiemon_Floral-shaped_Bowl.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/1934.98_-_Arita_Ware_Kakiemon_Floral-shaped_Bowl.jpg/1280px-1934.98_-_Arita_Ware_Kakiemon_Floral-shaped_Bowl.jpg"
+    },
+    "noma": {
+      "title": "A dish of greens at Noma, Copenhagen, June 2015 (not the Kyoto residency)",
+      "credit": "City Foodsters",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dish_of_greens._Some_of_the_vegetables_are_grilled._Some_are_fresh._And_others_have_been_lightly_salted._The_plate_beneath_has_been_brushed_with_a_paste_made_of_dry_scallops._(19289690541).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Dish_of_greens._Some_of_the_vegetables_are_grilled._Some_are_fresh._And_others_have_been_lightly_salted._The_plate_beneath_has_been_brushed_with_a_paste_made_of_dry_scallops._(19289690541).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Dish_of_greens._Some_of_the_vegetables_are_grilled._Some_are_fresh._And_others_have_been_lightly_salted._The_plate_beneath_has_been_brushed_with_a_paste_made_of_dry_scallops._(19289690541).jpg/1280px-Dish_of_greens._Some_of_the_vegetables_are_grilled._Some_are_fresh._And_others_have_been_lightly_salted._The_plate_beneath_has_been_brushed_with_a_paste_made_of_dry_scallops._(19289690541).jpg"
+    },
+    "museum": {
+      "title": "Hans J. Wegner: Just One Good Chair exhibition, Designmuseum Danmark, 2014",
+      "credit": "Richard Leeming",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Just_One_Good_Chair_exhibition_at_Designmuseum_Danmark.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Just_One_Good_Chair_exhibition_at_Designmuseum_Danmark.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Just_One_Good_Chair_exhibition_at_Designmuseum_Danmark.jpg/1280px-Just_One_Good_Chair_exhibition_at_Designmuseum_Danmark.jpg"
+    },
+    "aaltopatent": {
+      "title": "Alvar Aalto, Process of Bending Wood, U.S. Patent 2,042,976, granted June 2, 1936",
+      "credit": "Alvar Aalto / U.S. Patent Office, original historical patent plate",
+      "license": "Historical U.S. patent publication (1936)",
+      "licenseUrl": "https://patents.google.com/patent/US2042976A/en",
+      "source": "https://patents.google.com/patent/US2042976A/en",
+      "src": "https://patentimages.storage.googleapis.com/0d/3f/bd/8ac3313caaf831/US2042976-drawings-page-1.png",
+      "original": "https://patentimages.storage.googleapis.com/0d/3f/bd/8ac3313caaf831/US2042976-drawings-page-1.png"
+    },
+    "phpatent": {
+      "title": "Poul Henningsen, Reflector for Incandescent Lamps, U.S. Patent 1,757,527, granted May 6, 1930",
+      "credit": "Poul Henningsen / U.S. Patent Office, original historical patent plate",
+      "license": "Historical U.S. patent publication (1930)",
+      "licenseUrl": "https://patents.google.com/patent/US1757527A/en",
+      "source": "https://patents.google.com/patent/US1757527A/en",
+      "src": "https://patentimages.storage.googleapis.com/ef/53/02/ca2e4e3bc157e1/US1757527-drawings-page-1.png",
+      "original": "https://patentimages.storage.googleapis.com/ef/53/02/ca2e4e3bc157e1/US1757527-drawings-page-1.png"
+    }
+  },
+  "placements": {
+    "1": [
+      [
+        "carp",
+        "vase"
+      ],
+      [
+        "two-traditions",
+        "katsura"
+      ],
+      [
+        "two-traditions",
+        "garden"
+      ]
+    ],
+    "2": [
+      [
+        "story-1",
+        "larsson"
+      ],
+      [
+        "story-4",
+        "home"
+      ]
+    ],
+    "3": [
+      [
+        "story-2",
+        "moon"
+      ],
+      [
+        "story-4",
+        "shaker"
+      ]
+    ],
+    "4": [
+      [
+        "story-1",
+        "plan"
+      ],
+      [
+        "story-3",
+        "shofuso"
+      ],
+      [
+        "story-4",
+        "church"
+      ]
+    ],
+    "5": [
+      [
+        "story-2",
+        "safari"
+      ],
+      [
+        "story-3",
+        "round"
+      ],
+      [
+        "story-3",
+        "wishbone"
+      ]
+    ],
+    "6": [
+      [
+        "story-1",
+        "vodder"
+      ],
+      [
+        "story-1",
+        "chieftain"
+      ],
+      [
+        "story-4",
+        "museum"
+      ]
+    ],
+    "7": [
+      [
+        "story-1",
+        "aaltopatent"
+      ],
+      [
+        "story-1",
+        "factory"
+      ],
+      [
+        "story-2",
+        "butterfly"
+      ],
+      [
+        "story-2",
+        "monti"
+      ]
+    ],
+    "8": [
+      [
+        "story-1",
+        "egg"
+      ],
+      [
+        "story-3",
+        "lamino"
+      ]
+    ],
+    "9": [
+      [
+        "story-1",
+        "nakashima"
+      ],
+      [
+        "story-1",
+        "shop"
+      ],
+      [
+        "story-2",
+        "stool"
+      ]
+    ],
+    "10": [
+      [
+        "story-1",
+        "aaltopatent"
+      ],
+      [
+        "story-2",
+        "kumiko"
+      ],
+      [
+        "story-3",
+        "plane"
+      ]
+    ],
+    "11": [
+      [
+        "story-1",
+        "muji"
+      ],
+      [
+        "story-3",
+        "church"
+      ]
+    ],
+    "12": [
+      [
+        "story-1",
+        "trolley"
+      ],
+      [
+        "story-3",
+        "roses"
+      ]
+    ],
+    "13": [
+      [
+        "story-1",
+        "home"
+      ],
+      [
+        "story-2",
+        "katsura"
+      ],
+      [
+        "story-3",
+        "kumiko"
+      ]
+    ],
+    "14": [
+      [
+        "story-4",
+        "hammershoi"
+      ],
+      [
+        "story-4",
+        "pine"
+      ]
+    ],
+    "15": [
+      [
+        "story-1",
+        "leklint"
+      ],
+      [
+        "story-2",
+        "phpatent"
+      ],
+      [
+        "story-3",
+        "akari"
+      ]
+    ],
+    "16": [
+      [
+        "story-2",
+        "noma"
+      ],
+      [
+        "story-3",
+        "arita"
+      ]
+    ],
+    "17": [
+      [
+        "story-1",
+        "stool"
+      ],
+      [
+        "story-2",
+        "chieftain"
+      ],
+      [
+        "story-2",
+        "safari"
+      ],
+      [
+        "story-2",
+        "butterfly"
+      ]
+    ],
+    "18": [
+      [
+        "story-1",
+        "plane"
+      ],
+      [
+        "story-2",
+        "aaltopatent"
+      ],
+      [
+        "story-3",
+        "shop"
+      ]
+    ],
+    "19": [
+      [
+        "story-2",
+        "nakashima"
+      ],
+      [
+        "story-3",
+        "lamino"
+      ]
+    ],
+    "20": [
+      [
+        "story-2",
+        "tools"
+      ],
+      [
+        "story-2",
+        "museum"
+      ]
+    ]
+  },
+  "covers": [
+    "vase",
+    "larsson",
+    "moon",
+    "shofuso",
+    "round",
+    "vodder",
+    "butterfly",
+    "egg",
+    "nakashima",
+    "kumiko",
+    "muji",
+    "trolley",
+    "katsura",
+    "hammershoi",
+    "leklint",
+    "arita",
+    "chieftain",
+    "plane",
+    "shop",
+    "museum"
+  ],
+  "hero": "home",
+  "policy": "Only images supported by identified archival or photographic source records. Original research references retained as links; computer-drawn editorial artwork is not displayed."
+}
