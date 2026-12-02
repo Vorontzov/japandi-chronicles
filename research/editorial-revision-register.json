@@ -1410,6 +1410,324 @@
       "source": "archive-r-formatted.html",
       "before": "Both existing supplements also need a rigorous source audit before consolidation into a definitive reference. Some historical anecdotes still rely on manufacturers&#x27; own accounts, certain cultural connections are interpretive, and the original image and citation recovery limitations remain unresolved.",
       "after": "Before the existing supplements can be consolidated into a definitive reference, their sources need a rigorous audit. Some historical anecdotes rely on manufacturers&#x27; own accounts, certain cultural connections remain interpretations, and the recovery of original images and citation information is incomplete."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Japandi has a longer history than its contemporary appearance suggests.",
+      "after": "Japandi has a longer and richer history than its contemporary appearance suggests.",
+      "audit_of": 1
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "These tensions help explain how to appreciate, design, make and write about Japandi furniture.",
+      "after": "Understanding these tensions is essential to appreciating, designing, making and writing intelligently about Japandi furniture.",
+      "audit_of": 4
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The following designers would form a useful starting point for a furniture studio specializing in Japandi.",
+      "after": "The following designers would be among the first to study when establishing a furniture studio specializing in Japandi.",
+      "audit_of": 19
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "These examples illustrate how <strong>complex manufacturing processes can produce visually simple furniture.</strong>",
+      "after": "These examples show how the visual simplicity of high-end Japandi can emerge from unusually complex manufacturing processes.",
+      "audit_of": 26
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "A film that revisits Swedish domestic culture",
+      "after": "A film that revisits and reinterprets Swedish domestic culture",
+      "audit_of": 37
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "At the time, Japanese welfare facilities used considerable quantities of furniture imported from Northern Europe. Japanese manufacturers found it difficult to reproduce the combination of visual lightness, structural strength and carefully developed functions.",
+      "after": "At the time, much of the furniture used in Japanese welfare facilities came from Northern Europe. Japanese manufacturers found it difficult to reproduce its combination of visual lightness, structural strength and functional sophistication.",
+      "audit_of": 51
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "In repairing the furniture, the Japanese craftspeople studied how the parts of a Danish chair worked together, how its joints were shaped, how the grain was oriented and how an apparently simple structure carried weight.",
+      "after": "In repairing the furniture, the Japanese craftspeople began to understand how the parts of Danish chairs worked together, how their joints were shaped, how the grain was oriented and how their apparently simple structures carried loads.",
+      "audit_of": 52
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Noritsugu Oda rarely appears in conventional accounts of Japandi, despite his contribution to the history of furniture.",
+      "after": "Noritsugu Oda is a compelling figure who is largely absent from conventional accounts of Japandi.",
+      "audit_of": 57
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The designer assumed financial responsibility for the unsuccessful experiment. He did not leave the craftsman to absorb the cost.",
+      "after": "The designer took responsibility for the financial consequences of his unsuccessful experiment instead of leaving the craftsman to absorb them. That was an admirable decision.",
+      "audit_of": 60
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The innovation lay in changing how the company purchased and selected material. A rustic-looking finish alone would not have achieved the same result.",
+      "after": "The innovation lay in changing how the company purchased and selected material, rather than simply giving the wood a rustic-looking finish.",
+      "audit_of": 66
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "A single tree could also supply the material for a contemporary furniture commission. A family might order a dining table, several smaller pieces of furniture and a collection of personal objects, all made from the same timber. In time, those related objects might pass to different generations.",
+      "after": "A family could commission a dining table, several smaller pieces of furniture and personal objects, all made from the same tree. The shared timber would connect these objects materially even if they eventually passed to different generations.",
+      "audit_of": 67
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Studying a designer&#x27;s work and studying how that designer thinks are different undertakings.",
+      "after": "Studying a great designer&#x27;s work and studying how that designer thinks are different undertakings.",
+      "audit_of": 83
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The first supplies visual inspiration; the second can change how a designer approaches a problem.",
+      "after": "The first supplies visual inspiration; the second can change how a designer thinks and develops ideas.",
+      "audit_of": 84
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Many furniture designers spend their careers refining the chair. Nanna Ditzel questioned the need for its familiar form.",
+      "after": "Some furniture designers spend their careers refining the chair. Nanna Ditzel questioned the need for its familiar form.",
+      "audit_of": 86
+    },
+    {
+      "source": "archive-c.html",
+      "before": "She removed the sofa, armchairs and coffee table, replacing them with a continuous arrangement of upholstered cushions at different heights. The inhabitants could sit, lie down, lean, move about and interact in ways conventional furniture discouraged.",
+      "after": "She removed the conventional sofa, armchairs and coffee table, replacing them with a continuous arrangement of upholstered cushions at different heights. The inhabitants could sit, lie down, lean, move about and interact in unconventional ways.",
+      "audit_of": 87
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Traditional Japanese domestic life offers a parallel, since its furniture and customary postures often differ from those of European seating. Direct Japanese influence on Ditzel&#x27;s Stairscapes has not been established.",
+      "after": "Traditional Japanese domestic life offers a parallel, since its furniture and customary postures often differ fundamentally from conventional European seating. The research has not established a direct Japanese influence on Ditzel&#x27;s Stairscapes.",
+      "audit_of": 89
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The atlas has reached its approximate intended size. Six objects have full dossiers covering thirteen aspects; the other cataloged pieces still need comparable treatment. A definitive encyclopedia would also require reconciling duplicate models, verifying the materials and dimensions of specific editions, and examining original engineering records. Some anecdotes and manufacturing histories rely on institutional or manufacturer accounts and have yet to be checked against archival correspondence.",
+      "after": "The atlas has reached its approximate intended size. Six objects have full dossiers covering thirteen aspects; the other cataloged pieces still need comparable treatment. A definitive encyclopedia would also require reconciling duplicate models, verifying the materials and dimensions of specific editions, and examining original engineering records. Some personal anecdotes and manufacturing histories still rely on institutional or manufacturer accounts rather than independently examined archival correspondence.",
+      "audit_of": 107
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The first two investigations contain 91 sections on history, culture, philosophy and technique. Some subjects have received more attention than others.",
+      "after": "The first two investigations contain 91 sections on history, culture, philosophy and technique. Some subjects have received more attention than others, leaving considerable scope for further discoveries.",
+      "audit_of": 114
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The existing material is ample for an introductory article. A professional furniture design and manufacturing practice requires more specialized knowledge.",
+      "after": "The existing material is more than sufficient for an ordinary article about Japandi. Building genuine subject expertise and a distinctive furniture design and manufacturing practice requires more research.",
+      "audit_of": 117
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This investigation would examine designers whose lives, working methods and discoveries have received insufficient attention.",
+      "after": "This investigation would examine figures whose creative methods, unusual lives and artistic discoveries have received insufficient attention.",
+      "audit_of": 118
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The proposed taxonomy would classify furniture components by form, structural function, manufacturing requirements and compatibility with other components.",
+      "after": "The proposed comprehensive taxonomy would classify furniture components by their visual variations, structural implications, manufacturing requirements and compatibility with other components.",
+      "audit_of": 124
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The psychology of interiors is often treated superficially in writing about Japandi.",
+      "after": "The psychology of interiors may be the least thoroughly explored area in conventional writing about Japandi.",
+      "audit_of": 131
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "These questions could reveal contradictions that conventional accounts of Japandi overlook.",
+      "after": "These questions could yield some of the research project&#x27;s most original and intellectually engaging material.",
+      "audit_of": 137
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "They would also help distinguish design criticism from promotional language.",
+      "after": "They would also help the research avoid repeating the promotional clichés that surround Japandi.",
+      "audit_of": 138
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The remaining investigations would connect the cultural history to the practical work of designing and making furniture.",
+      "after": "The remaining investigations could prove even more valuable than the earlier ones by turning the cultural understanding into practical design skills.",
+      "audit_of": 144
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "<strong>Research coverage.</strong> The material was sufficient for substantial editorial publication about Japandi. At the time of this assessment, the qualitative estimate for coverage of a professional furniture reference was approximately two-thirds.",
+      "after": "<strong>Research coverage.</strong> The material was sufficient for substantial, authoritative editorial publication about Japandi. At the time of this assessment, the researcher estimated that the project was approximately two-thirds of the way toward the knowledge needed for professional mastery of Japandi furniture.",
+      "audit_of": 150
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Mingei valued useful, accessible objects, skilled workmanship, natural materials and the beauty that develops as makers refine their methods over generations.",
+      "after": "Mingei valued usefulness, accessibility, craftsmanship, natural materials and the beauty of objects shaped by accumulated practical knowledge.",
+      "audit_of": 155
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The anonymous, inexpensive objects admired by Mingei advocates sometimes inspire exceptionally expensive designer objects today. That tension between humility and luxury runs through contemporary Japandi.",
+      "after": "The anonymous, inexpensive and useful objects admired by Mingei advocates sometimes inspire exceptionally expensive designer objects today. That tension between humility and luxury runs through contemporary Japandi.",
+      "audit_of": 156
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The documented Asian inspiration for his Wishbone Chair was Chinese Ming-dynasty seating, a distinction worth retaining in any history of Japandi. The chair was not based on Japanese furniture.",
+      "after": "The documented Asian inspiration for his Wishbone Chair was Chinese Ming-dynasty seating, rather than Japanese furniture. That distinction is worth retaining in any history of Japandi.",
+      "audit_of": 158
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "In her Japanese reinterpretations of European modernist furniture, changes in material and manufacturing tradition altered the cultural meaning of existing designs.",
+      "after": "Her Japanese reinterpretations of European modernist furniture illustrate how changes in material and manufacturing tradition can alter the cultural meaning of existing designs.",
+      "audit_of": 161
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Kjærholm&#x27;s carefully engineered combinations of steel, leather, stone and wicker offer another direction for Japandi: treating industrial materials with the care and restraint ordinarily associated with timber.",
+      "after": "Kjærholm&#x27;s carefully engineered combinations of steel, leather, stone and wicker offer another direction for Japandi: treating industrial materials with the discipline and sensitivity ordinarily associated with timber.",
+      "audit_of": 162
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Refined hardwood construction and complex joinery. Its documented influence on Wegner gives it historical significance.",
+      "after": "Refined hardwood construction and sophisticated joinery. Its documented influence on Wegner gives it historical significance.",
+      "audit_of": 171
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Ando&#x27;s buildings explore how a small number of architectural elements can evoke an intense emotional response.",
+      "after": "Ando&#x27;s buildings can be read as explorations of how very few architectural elements can evoke an intense emotional response.",
+      "audit_of": 172
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The principle is to develop a relationship with living things. Artificial symbols of nature chosen merely to fit a visual theme cannot establish that same relationship.",
+      "after": "The principle is to develop a genuine relationship with living things, instead of buying artificial symbols of nature simply because they fit a visual theme.",
+      "audit_of": 181
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Accessible furniture is a promising direction for Japandi. Traditional low seating can be unsuitable for older people or people with limited mobility. A collection could retain the calm appearance of the style while using appropriate seat heights and supportive armrests to make sitting down, getting up and moving about easier.",
+      "after": "Accessible furniture offers a promising commercial direction for Japandi. Traditional low seating can be unsuitable for older people or people with limited mobility. A collection could retain the calm appearance of the style while providing appropriate seat heights, supportive armrests and greater ease of movement.",
+      "audit_of": 185
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "His twelve published reminiscences offer an account of the furniture world rarely found in conventional design histories.",
+      "after": "His twelve published reminiscences are a rich source for anyone interested in the eccentricities of the furniture world.",
+      "audit_of": 190
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Kuramata belongs primarily to experimental modern and postmodern design. His work broadens the range of Japanese design that a Japandi designer might draw upon, revealing its surreal, humorous, psychologically complex and technically adventurous possibilities.",
+      "after": "Kuramata belongs primarily to experimental modern and postmodern design, outside Japandi itself. His work broadens the range of Japanese design that a Japandi designer might draw upon: it can be surreal, humorous, psychologically complex and technically adventurous.",
+      "audit_of": 198
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Bak&#x27;s design illustrates a humanistic approach to minimalism: her concern for the person using the furniture and the space available led her to reduce its form.",
+      "after": "Bak arrived at minimalism through empathy and practical necessity, an example of humanistic contemporary design.",
+      "audit_of": 209
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "A restrained furniture form can accommodate complex textiles that catch and reflect light subtly. The decorative effect may come from the structure of the textile itself, without additional surface ornament.",
+      "after": "A restrained furniture form can accommodate complex textiles that catch and reflect light subtly. The decorative richness may reside in the material itself, without additional surface ornament.",
+      "audit_of": 213
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "In 1955, the Japan Housing Corporation established the <em>dining-kitchen</em> as a central feature of modern Japanese housing.",
+      "after": "In 1955, the Japan Housing Corporation established the <em>dining-kitchen</em> as an important feature of modern Japanese housing.",
+      "audit_of": 214
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The sources collected during the second investigation include historical photographs, first-person recollections, technical explanations and furniture illustrations.",
+      "after": "Many of the most useful sources from the second investigation contain historical photographs, first-person recollections, technical explanations and furniture illustrations.",
+      "audit_of": 227
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Some manufacturers supplied accounts of their own histories. These offer firsthand information, although certain biographical and commercial anecdotes still need independent corroboration. The design classifications and workshop exercises are original proposals. The manufacturing descriptions explain technical principles; they do not provide fully engineered production specifications.",
+      "after": "Some sources are manufacturers&#x27; accounts of their own histories. These offer valuable firsthand information, although independent corroboration would strengthen certain biographical and commercial anecdotes. The proposed design classifications and workshop exercises are original interpretations. The manufacturing descriptions explain technical principles; they do not provide fully engineered production specifications.",
+      "audit_of": 228
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Jalk trained as a cabinetmaker and studied under Kaare Klint. Few women worked in the profession at the time.",
+      "after": "Jalk trained as a cabinetmaker and studied under Kaare Klint, entering a profession in which women were still substantially underrepresented.",
+      "audit_of": 230
+    },
+    {
+      "source": "archive-c.html",
+      "before": "In 1924, he helped establish the furniture school at the Royal Danish Academy of Fine Arts. His method required designers to study existing furniture, measure the human body and examine the objects people needed to store.",
+      "after": "In 1924, he helped establish the furniture school at the Royal Danish Academy of Fine Arts. He developed a method grounded in the systematic study of existing furniture, human dimensions and the objects people needed to store.",
+      "audit_of": 236
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Klint regarded the design of a cabinet as incomplete if the designer did not know what it would hold. Its dimensions should follow from the physical requirements of its contents and the people using it.",
+      "after": "For Klint, designing a cabinet without knowing what it would hold was a fundamental flaw in the approach. Its dimensions should follow from the physical requirements of its contents and the people using it.",
+      "audit_of": 237
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Frank also argued that patterns could make people feel more comfortable. For a modernist architect working among advocates of unornamented surfaces, this was an unusual position.",
+      "after": "Frank also argued that patterns could contribute to psychological comfort. For a modernist architect working in an intellectual environment that celebrated unornamented surfaces, this was an unusual position.",
+      "audit_of": 244
+    },
+    {
+      "source": "archive-c.html",
+      "before": "METROCS publishes very high static load figures for the stool without specifying the test conditions. These are manufacturer specifications, not guarantees of safe working loads under all conditions.",
+      "after": "METROCS publishes very high static load figures for the stool. These should be treated as manufacturer specifications under unspecified test conditions, rather than guarantees of safe working loads under all conditions.",
+      "audit_of": 248
+    },
+    {
+      "source": "archive-c.html",
+      "before": "His study of American colonial buildings and modern American architecture prompted him to reconsider how traditional Japanese construction might inform modern buildings.",
+      "after": "His exposure to American colonial buildings and modern American architecture encouraged him to reconsider the possibilities for modern design within Japanese architectural traditions.",
+      "audit_of": 250
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The appearance of the furniture unfolds over time as someone uses it, giving the designer control over when a visual element is revealed.",
+      "after": "The appearance of the furniture unfolds over time as someone interacts with it. This introduces time as a dimension of furniture design.",
+      "audit_of": 263
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The entries identify gaps in the available information, including missing internal manufacturing costs, engineering test results and original workshop specifications. They do not supply invented figures or specifications.",
+      "after": "Where internal manufacturing costs, engineering test results or original workshop specifications are unavailable, the entries identify those gaps rather than inventing details.",
+      "audit_of": 267
+    },
+    {
+      "source": "archive-c.html",
+      "before": "A studio could develop its own library of patterns, adjusting each pattern to the technical requirements of a project.",
+      "after": "A studio could develop a proprietary library of patterns, adjusting each pattern to the technical requirements of a project.",
+      "audit_of": 268
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The coverage figures are qualitative judgments about the state of the research. They are not measured completion statistics.",
+      "after": "The coverage figures are qualitative judgments about progress toward a comprehensive professional knowledge base. They are not measured completion statistics.",
+      "audit_of": 276
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Before the existing supplements can be consolidated into a definitive reference, their sources need a rigorous audit. Some historical anecdotes rely on manufacturers&#x27; own accounts, certain cultural connections remain interpretations, and the recovery of original images and citation information is incomplete.",
+      "after": "Before the two existing supplements can be consolidated into a definitive reference, their sources need a rigorous audit. Some historical anecdotes still rely on manufacturers&#x27; own accounts, certain cultural connections remain interpretations, and the recovery of original images and citation information is incomplete.",
+      "audit_of": 281
     }
   ]
 }
