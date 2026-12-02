@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vorontzov.github.io/japandi-chronicles/sitemap.xml
