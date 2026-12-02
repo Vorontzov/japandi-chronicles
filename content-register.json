@@ -440,6 +440,28 @@
         "url": "assets/documentary/ae1f940417d9dae76e769ac794703eb5a732a8aa7638e85726b0854f11068394.jpg",
         "source": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto._Stool_60.jpg"
       }
+    },
+    {
+      "part": 22,
+      "title": "The Small Space Between Two Doors",
+      "category": "Craft",
+      "file": "part-22.html",
+      "source_sections": [
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19",
+        "D20",
+        "D21",
+        "D22",
+        "D23",
+        "D24",
+        "D25",
+        "D26"
+      ],
+      "word_count": 1723,
+      "research_supplement": "IV"
     }
   ],
   "source_documents": {
@@ -3830,8 +3852,8 @@
     "numbered_sections_expected": 131,
     "roadmap_sections": 5,
     "original_numbered_sections": 131,
-    "new_numbered_sections_published": 14,
-    "total_numbered_sections_assigned": 145
+    "new_numbered_sections_published": 26,
+    "total_numbered_sections_assigned": 157
   },
   "additional_visual_references": [
     {
@@ -3952,6 +3974,66 @@
         "id": "D14",
         "title": "What remains in Supplement IV",
         "anchor": "part-21.html#d14"
+      },
+      {
+        "id": "D15",
+        "title": "Front construction and motion",
+        "anchor": "part-22.html#d15"
+      },
+      {
+        "id": "D16",
+        "title": "Calculating inset door widths",
+        "anchor": "part-22.html#d16"
+      },
+      {
+        "id": "D17",
+        "title": "Hinges and their movement envelope",
+        "anchor": "part-22.html#d17"
+      },
+      {
+        "id": "D18",
+        "title": "Tolerance and shadow gaps",
+        "anchor": "part-22.html#d18"
+      },
+      {
+        "id": "D19",
+        "title": "Edge profiles and material",
+        "anchor": "part-22.html#d19"
+      },
+      {
+        "id": "D20",
+        "title": "Grip and opening force",
+        "anchor": "part-22.html#d20"
+      },
+      {
+        "id": "D21",
+        "title": "Push opening and soft closing",
+        "anchor": "part-22.html#d21"
+      },
+      {
+        "id": "D22",
+        "title": "Five ways to move a front",
+        "anchor": "part-22.html#d22"
+      },
+      {
+        "id": "D23",
+        "title": "Door mass and hardware",
+        "anchor": "part-22.html#d23"
+      },
+      {
+        "id": "D24",
+        "title": "Drawings for fabrication",
+        "anchor": "part-22.html#d24"
+      },
+      {
+        "id": "D25",
+        "title": "Three millwork design experiments",
+        "anchor": "part-22.html#d25"
+      },
+      {
+        "id": "D26",
+        "title": "A record for each cabinet detail",
+        "anchor": "part-22.html#d26"
       }
     ],
     "sources": [
@@ -4044,6 +4126,51 @@
         "id": "S18",
         "title": "BIFMA: Standards descriptions",
         "url": "https://www.bifma.org/page/StandardsShortDesc"
+      },
+      {
+        "id": "S19",
+        "title": "House of Finn Juhl: Sideboard",
+        "url": "https://finnjuhl.com/collection/storage-shelving/sideboard"
+      },
+      {
+        "id": "S20",
+        "title": "Blum catalogue 2022/2023, CLIP 100° hinge, p. 81",
+        "url": "https://publications.blum.com/2022/catalogue/en/81/"
+      },
+      {
+        "id": "S21",
+        "title": "Blum catalogue 2024/2025, LEGRABOX TIP-ON BLUMOTION, p. 397",
+        "url": "https://publications.blum.com/2024/catalogue/en/397/"
+      },
+      {
+        "id": "S22",
+        "title": "Blum: TIP-ON BLUMOTION for MOVENTO",
+        "url": "https://www.blum.com/us/en/products/motion-technologies/tip-on-blumotion/movento/overview/"
+      },
+      {
+        "id": "S23",
+        "title": "Blum: REVEGO pocket door systems",
+        "url": "https://www.blum.com/us/en/products/pocketsystems/revego/overview/"
+      },
+      {
+        "id": "S24",
+        "title": "Blum catalogue 2027/2028, REVEGO uno + uno, p. 551",
+        "url": "https://publications.blum.com/2026/catalogue/en/551/"
+      },
+      {
+        "id": "S25",
+        "title": "United States Access Board: ADA Standards",
+        "url": "https://www.access-board.gov/ada/"
+      },
+      {
+        "id": "S26",
+        "title": "United States Access Board: Guide to operable parts",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-operable-parts/"
+      },
+      {
+        "id": "S27",
+        "title": "Blum: TIP-ON for doors",
+        "url": "https://www.blum.com/us/en/products/motion-technologies/tip-on-doors/overview/"
       }
     ],
     "status": "Foundation published; dedicated component atlas and validation remain."
