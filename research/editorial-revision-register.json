@@ -1380,6 +1380,36 @@
       "source": "archive-c.html",
       "before": "The ultimate objective would be to develop something considerably more valuable than a collection of beautiful furniture photographs: a <strong>generative visual and structural grammar capable of producing original Japandi furniture designs.</strong>",
       "after": "The proposed goal is a <strong>generative visual and structural grammar for original Japandi furniture designs.</strong> Such a reference would allow designers to construct new forms from underlying principles instead of relying on photographs for inspiration."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "These are qualitative estimates of how much ground the research has covered, not measured completion statistics.",
+      "after": "The coverage figures are qualitative judgments about the state of the research. They are not measured completion statistics."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The earlier research introduced the major manufacturing principles. It did not examine their technical details exhaustively.",
+      "after": "The earlier research introduced the major manufacturing principles, leaving many technical details for closer study."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "For a custom millwork manufacturer, the research could reveal ways to develop a distinctive position in the design market.",
+      "after": "A custom millwork manufacturer could use the findings to identify a distinctive position in the design market."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Each category would include historical precedents, exemplary contemporary projects, design variations, technical considerations, potential mistakes and opportunities for original product development.",
+      "after": "Each category would examine historical precedents, exemplary contemporary projects, variations in design, technical requirements, potential mistakes and opportunities to develop original products."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This could become a valuable internal resource for designers, salespeople, cabinetmakers and marketing professionals.",
+      "after": "The resulting reference could serve designers, salespeople, cabinetmakers and marketing professionals within a company."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Both existing supplements also need a rigorous source audit before consolidation into a definitive reference. Some historical anecdotes still rely on manufacturers&#x27; own accounts, certain cultural connections are interpretive, and the original image and citation recovery limitations remain unresolved.",
+      "after": "Before the existing supplements can be consolidated into a definitive reference, their sources need a rigorous audit. Some historical anecdotes rely on manufacturers&#x27; own accounts, certain cultural connections remain interpretations, and the recovery of original images and citation information is incomplete."
     }
   ]
 }
