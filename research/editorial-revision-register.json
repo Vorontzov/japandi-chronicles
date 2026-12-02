@@ -940,6 +940,211 @@
       "source": "archive-a-formatted.html",
       "before": "This requires a sophisticated understanding of human psychology, artistic composition, structural engineering, manufacturing economics and cultural history.",
       "after": "These decisions require a knowledge of human psychology, artistic composition, structural engineering, manufacturing economics and cultural history."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Among his particular obsessions were the works of Hans Wegner, Finn Juhl, Børge Mogensen and other Nordic designers.",
+      "after": "He was especially drawn to the work of Hans Wegner, Finn Juhl, Børge Mogensen and other Nordic designers."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "His home in Hokkaido resembles a museum of twentieth-century furniture, with an important difference: the chairs are there to be used.",
+      "after": "His home in Hokkaido resembles a museum of twentieth-century furniture, except that people can sit in the chairs."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "For anyone interested in the eccentricities of the furniture world, his twelve published reminiscences are a treasure.",
+      "after": "His twelve published reminiscences offer an account of the furniture world rarely found in conventional design histories."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Oda&#x27;s story demonstrates that cultural preservation can originate in one individual&#x27;s extraordinarily persistent curiosity.",
+      "after": "Oda&#x27;s decades of collecting show how one person&#x27;s persistent curiosity can help preserve a cultural inheritance."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "It also illustrates a recurring pattern in design history: an attempt to solve a small practical problem generates a technique, the technique creates a recognizable aesthetic, and the aesthetic eventually establishes an entire business.",
+      "after": "The history illustrates a recurring sequence in design: a practical problem leads to a new technique, the technique produces a recognizable form, and that form becomes the basis of a business."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "It also suggests an important distinction between market acceptance and artistic achievement. An object can initially fail because its audience has not yet developed the vocabulary necessary to appreciate it.",
+      "after": "Commercial reception and artistic achievement need to be assessed separately. A new object may fail at first because its audience has yet to develop the aesthetic vocabulary to appreciate it."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Juhl was trained in architecture and largely taught himself furniture design. His collaboration with Vodder enabled him to concentrate on sculptural form while an exceptionally accomplished cabinetmaker resolved many of the complexities of wooden construction.",
+      "after": "Trained in architecture, Juhl largely taught himself furniture design. Working with Vodder allowed him to concentrate on sculptural form while an accomplished cabinetmaker worked out many of the difficulties of wooden construction."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The designer imagines the form. The cabinetmaker discovers how to make it physically possible. During the process, manufacturing limitations can reshape the original artistic idea and generate entirely new solutions.",
+      "after": "A designer may imagine a form while the cabinetmaker works out how to build it. As they encounter manufacturing limitations, the two may revise the original idea and find solutions neither had considered at the outset."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "In a great collaboration, the distinction between designing and making becomes increasingly difficult to establish.",
+      "after": "In such a collaboration, it can be difficult to say where the work of designing ends and the work of making begins."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "His approach offers a model for furniture designers: remain physically present where the object is being made. A drawing can conceal a problem that becomes immediately apparent when its components are held in one&#x27;s hands.",
+      "after": "Furniture designers can learn from his habit of spending time in the workshop. A problem that goes unnoticed in a drawing may become apparent the moment someone holds the components in their hands."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Kuramata belongs primarily to experimental modern and postmodern design, rather than Japandi itself. Nevertheless, studying him dramatically expands the possibilities of the Japanese contribution to Japandi. Japanese design can be surreal, humorous, psychologically complex and technologically adventurous.",
+      "after": "Kuramata belongs primarily to experimental modern and postmodern design. His work broadens the range of Japanese design that a Japandi designer might draw upon, revealing its surreal, humorous, psychologically complex and technically adventurous possibilities."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "For contemporary furniture manufacturers, the example suggests a powerful creative approach: investigate traditional production methods that were never originally intended for furniture, and explore what would happen if they were applied to chairs, tables or architectural elements.",
+      "after": "Contemporary furniture manufacturers could study traditional production methods developed for other purposes and experiment with applying them to chairs, tables or architectural elements."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This is a sophisticated creative principle worth transferring into furniture design: imagine the psychological biography of the person inhabiting a room before deciding how that room should look.",
+      "after": "Furniture designers could borrow this method by imagining the experiences and psychological history of a room&#x27;s inhabitant before deciding how the room should look."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This belongs to an important furniture design tradition in which one object accommodates multiple related human activities.",
+      "after": "The design belongs to a tradition of furniture that accommodates several related human activities in a single object."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "There is also a valuable lesson in the creation of visual associations. The stool can evoke butterfly wings, a traditional Japanese architectural form or a natural organism without literally depicting any of these things.",
+      "after": "The stool also illustrates how visual associations work. Its form may suggest butterfly wings, traditional Japanese architecture or a living organism without depicting any of them literally."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The factory represents an essential principle of twentieth-century design history: manufacturing companies can become creative institutions in their own right.",
+      "after": "The factory illustrates the part manufacturing companies played in twentieth-century design as creative institutions in their own right."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "A designer who understands the possibilities of a factory&#x27;s machinery can invent furniture that could never have been imagined through sketching alone.",
+      "after": "A designer who understands how a factory&#x27;s machines work may discover forms that would never have occurred to someone working solely with sketches."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This is a promising direction for premium custom cabinetry. Customers could be offered different degrees of natural wood expression, from exceptionally uniform veneer to visibly characterful solid wood.",
+      "after": "A premium custom cabinetry business could offer customers a choice in how visibly the wood expresses its natural variations, from exceptionally uniform veneer to solid wood with pronounced individual features."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Her cross-disciplinary work raises an interesting possibility: a single creative language could govern the design of a room, its furniture, its tableware and its lighting without making those objects stylistically identical.",
+      "after": "Her work across disciplines suggests that a room, its furniture, tableware and lighting can share a design language without all looking alike."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Rather than relying exclusively on a conventional relationship in which international designers send drawings to a distant factory, Tan organized concentrated design workshops in Japan.",
+      "after": "Tan brought international designers to concentrated workshops in Japan instead of relying solely on drawings sent to a distant factory."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "These are verified examples of recent activity, rather than a comprehensive ranking of the world&#x27;s furniture manufacturers.",
+      "after": "These examples document recent activity. They do not constitute a comprehensive ranking of furniture manufacturers worldwide."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This is an especially valuable example of humanistic contemporary design. Bak arrived at minimalism through empathy and practical necessity.",
+      "after": "Bak&#x27;s design illustrates a humanistic approach to minimalism: her concern for the person using the furniture and the space available led her to reduce its form."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The Dream Chair belongs to the comparatively small group of furniture pieces that can be described as genuinely Japanese-Danish collaborations without relying on stylistic resemblance alone.",
+      "after": "The Dream Chair belongs to a relatively small group of pieces with a documented Japanese-Danish collaboration behind them, independent of any resemblance between the two design traditions."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Ishimoto is an important corrective to the assumption that the intersection of Japanese and Nordic design inevitably produces neutral colors.",
+      "after": "Ishimoto&#x27;s work challenges the assumption that Japanese and Nordic design must produce a neutral palette when brought together."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The resulting products suggest a sophisticated alternative to the plain linen upholstery commonly associated with Japandi.",
+      "after": "The resulting textiles offer an alternative to the plain linen upholstery commonly associated with Japandi."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Complex, subtly reflective textiles can coexist with restrained furniture forms. Decorative richness can reside within the material itself rather than being added to its surface.",
+      "after": "A restrained furniture form can accommodate complex textiles that catch and reflect light subtly. The decorative effect may come from the structure of the textile itself, without additional surface ornament."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "In 1955, the Japan Housing Corporation established the <em>dining-kitchen</em> concept as an important component of modern Japanese housing.",
+      "after": "In 1955, the Japan Housing Corporation established the <em>dining-kitchen</em> as a central feature of modern Japanese housing."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This historical development helps explain why the 1950s produced so many important Japanese chair designs.",
+      "after": "The change in domestic life helps explain the proliferation of significant Japanese chair designs during the 1950s."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This opens up possibilities for contemporary design: furniture that moves between different functions, concealed bedding, flexible partitions, multifunctional tables, integrated storage and spaces that change their character throughout the day.",
+      "after": "A contemporary designer might explore furniture that serves different functions, concealed bedding, flexible partitions, multifunctional tables and integrated storage, allowing rooms to change their character throughout the day."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Contemporary Japandi therefore offers possibilities for incorporating American historical furniture without departing from the intellectual foundations of the style.",
+      "after": "Selected pieces of historical American furniture can therefore fit within contemporary Japandi without departing from its underlying design principles."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "A furniture company could distinguish different collections according to these philosophies rather than organizing everything simply around wood species, product categories or stylistic labels.",
+      "after": "A furniture company could organize its collections around these design and manufacturing philosophies, instead of relying exclusively on wood species, product categories or stylistic labels."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This is a proposed commercial and technical classification, rather than a recognized manufacturing standard.",
+      "after": "The classification is proposed for commercial and technical analysis. It is not a recognized manufacturing standard."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Price alone does not determine the category. A modestly priced object can contain greater creative intelligence than an expensive, visually impressive piece.",
+      "after": "Price alone does not determine the category. A modestly priced object may embody a more ingenious solution than an expensive piece with an impressive appearance."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "A curved form can also be created by removing material from a solid or laminated blank. This is machining rather than bending, and introduces different considerations regarding grain direction, material consumption and strength.",
+      "after": "A maker can also cut a curve from a solid or laminated blank. Because the process removes material instead of bending it, machining poses different questions about grain direction, material consumption and strength."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "These exercises are my proposed applications of the designers&#x27; documented practices, rather than exercises they themselves published.",
+      "after": "The exercises are original proposals based on the designers&#x27; documented practices. The designers did not publish these exercises themselves."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The objective is to learn how these people generated ideas. Merely borrowing their recognizable forms would miss their most valuable contribution.",
+      "after": "The exercises are meant to teach how these designers arrived at their ideas. Copying their recognizable forms would leave their methods unexplored."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The original investigation proposed a seven-level scale of stylistic intensity. Further research suggests that Japandi would be better understood through several independent creative dimensions.",
+      "after": "The original investigation proposed a seven-level scale of stylistic intensity. Further research suggests that several independent design dimensions would describe Japandi more accurately."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This approach permits a much more nuanced conversation with clients than simply asking whether they like Japandi.",
+      "after": "These dimensions allow a designer to discuss clients&#x27; preferences in greater detail than a question about whether they like Japandi."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "These are original creative classifications. They are intended to enlarge the vocabulary available to furniture designers and clients rather than establish rigid new categories.",
+      "after": "These original classifications give furniture designers and clients a broader vocabulary for discussing design. They are not intended as rigid categories."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "These are especially valuable discoveries from this second investigation. Many contain historical photographs, first-person recollections, technical explanations and furniture illustrations.",
+      "after": "The sources collected during the second investigation include historical photographs, first-person recollections, technical explanations and furniture illustrations."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Some sources are manufacturers&#x27; accounts of their own histories. They provide valuable firsthand information, although independent corroboration would strengthen certain biographical and commercial anecdotes. The proposed design classifications and workshop exercises are original interpretations. The manufacturing descriptions explain technical principles rather than providing fully engineered production specifications.",
+      "after": "Some manufacturers supplied accounts of their own histories. These offer firsthand information, although certain biographical and commercial anecdotes still need independent corroboration. The design classifications and workshop exercises are original proposals. The manufacturing descriptions explain technical principles; they do not provide fully engineered production specifications."
     }
   ]
 }
