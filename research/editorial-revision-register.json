@@ -1,0 +1,730 @@
+{
+  "description": "Passage-level revisions to the reference editions; retained for comparison and synchronization of article notes. Original exports remain the source record.",
+  "revisions": [
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Reading note: The original visual references are retained as clickable image titles. The source export contains URLs rather than photograph files. Word image fields are linked to those exact URLs, not embedded photographs; if Word permits external content, select the fields and press F9 to attempt to display them. The direct image links remain usable independently of Word, subject to availability. Source badges without exported URLs are retained with recovered or explicitly labeled research links. Interactive charts are represented as printable, editable equivalents.",
+      "after": "Reading note: Image titles link to the original visual references. The source export contains image URLs rather than photograph files. The original Word document links its image fields to those URLs; where external content is permitted, selecting the fields and pressing F9 may display them. The direct links remain available subject to the original host. Citation labels without exported URLs are accompanied by recovered or explicitly labeled research links. Interactive charts have printable, editable equivalents."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The first surprise is that Japandi has a considerably richer history than its contemporary appearance suggests.",
+      "after": "Japandi has a longer history than its contemporary appearance suggests."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Looking at a photograph of a Japandi interior, one might assume that the style was invented by a group of contemporary interior designers who decided to combine Scandinavian furniture with Japanese minimalism. In reality, its intellectual and artistic ancestry encompasses more than 150 years of cultural exchange, centuries of Japanese craftsmanship, Buddhist aesthetics, Nordic social philosophy, industrial innovation, architectural experimentation, and some extraordinarily creative individuals.",
+      "after": "A photograph of a Japandi interior might suggest that contemporary designers simply decided to combine Scandinavian furniture with Japanese minimalism. Its artistic and intellectual ancestry, however, includes more than 150 years of cultural exchange, centuries of Japanese craftsmanship, Buddhist aesthetics, Nordic social philosophy, industrial innovation, architectural experiments and the work of individual designers."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The story involves diplomats, philosophers, cabinetmakers, ceramic artists, Buddhist scholars, painters, architects, filmmakers, fashion designers and even political movements.",
+      "after": "Diplomats, philosophers, cabinetmakers, ceramic artists, Buddhist scholars, painters, architects, filmmakers, fashion designers and political movements all figure in this history."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Understanding these tensions is essential if we want to appreciate, design, manufacture or write intelligently about Japandi furniture.",
+      "after": "These tensions help explain how to appreciate, design, make and write about Japandi furniture."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "There is also an important distinction to establish throughout this investigation. <strong>Japandi as a named contemporary interior style is relatively new. Japandi as a meeting of artistic sensibilities is much older.</strong> Some of the finest objects that we would associate with Japandi today were designed decades before the term existed.",
+      "after": "<strong>The name Japandi is relatively recent; the convergence of artistic sensibilities is much older.</strong> Some of the finest objects associated with the style today were designed decades before the term existed."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "There is no reliably established individual inventor of Japandi, nor is there an identifiable founding manifesto comparable to those associated with movements such as Futurism or Bauhaus.",
+      "after": "No evidence reliably identifies an individual inventor of Japandi or a founding manifesto comparable to those of Futurism or Bauhaus."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Nordic and Japanese modern design develop increasingly recognizable affinities.",
+      "after": "Nordic and Japanese modern design develop increasingly visible similarities."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Finnish and Danish design is exhibited in Tokyo.",
+      "after": "Tokyo hosts an exhibition of Finnish and Danish design."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Japanese-Scandinavian design becomes prominent at several international design fairs.",
+      "after": "Several international design fairs prominently feature Japanese-Scandinavian design."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "These are documented milestones rather than a definitive record of the first use of the word.",
+      "after": "The chronology records documented milestones. It does not establish when the word first appeared."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Interestingly, some of today&#x27;s most accomplished designers working at the intersection of Japanese and Scandinavian traditions are uncomfortable with the label itself. They fear that it reduces a profound cultural and material philosophy to a fashionable arrangement of beige furniture.",
+      "after": "Some accomplished contemporary designers who work in both Japanese and Scandinavian traditions are uncomfortable with the label. They fear that it reduces a complex philosophy of culture and materials to a fashionable arrangement of beige furniture."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Both traditions are far more diverse than these descriptions suggest. Japanese culture has magnificent examples of ornamentation, extravagance and theatricality, just as Scandinavian culture has rich traditions of color, pattern, elaborate decoration and monumental architecture.",
+      "after": "Neither tradition fits neatly within these descriptions. Japan has its own history of ornament, extravagance and theatricality; Scandinavian design encompasses rich color, pattern, elaborate decoration and monumental architecture."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Japandi represents a selective convergence of these cultures, rather than a comprehensive representation of either.",
+      "after": "Japandi brings together selected aspects of the two cultures; it cannot represent either in its entirety."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The implication is fascinating: what we recognize as Scandinavian design today was already shaped, in part, by encounters with Japanese aesthetics. Combining the two traditions can therefore amount to reconnecting ideas that have been in conversation for generations.",
+      "after": "Japanese aesthetics had already helped shape what we recognize today as Scandinavian design. A contemporary designer who brings the two traditions together may be reconnecting ideas that have circulated between them for generations."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Yanagi questioned the assumption that great beauty was necessarily produced by celebrated artists making unique and expensive works. He discovered extraordinary beauty in bowls, baskets, textiles, tools and other humble objects made for everyday use.",
+      "after": "Yanagi questioned the assumption that beauty of the highest order belonged to unique, expensive works by celebrated artists. He found it in bowls, baskets, textiles, tools and other modest objects made for everyday use."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "What makes the movement especially relevant to Japandi is its international ancestry. Yanagi admired Korean ceramics. The British potter Bernard Leach became one of the movement&#x27;s leading international advocates. English Arts and Crafts thinkers William Morris and John Ruskin also contributed to its intellectual background.",
+      "after": "The movement's international ancestry helps explain its relevance to Japandi. Yanagi admired Korean ceramics. The British potter Bernard Leach became one of the movement&#x27;s leading international advocates. English Arts and Crafts thinkers William Morris and John Ruskin also contributed to its intellectual background."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "A fascinating characteristic of his working method was his willingness to design a building from its interior outward. He began with human activities, objects and rooms, and developed the architecture around them.",
+      "after": "His working method often began inside a building and proceeded outward. He began with human activities, objects and rooms, and developed the architecture around them."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Yanagi&#x27;s Butterfly Stool, designed in 1954, transformed industrially molded plywood into an object of extraordinary sculptural elegance. Its two matching wooden shells are connected by metal fittings.",
+      "after": "Yanagi&#x27;s Butterfly Stool, designed in 1954, derives its sculptural elegance from industrially molded plywood. Metal fittings connect its two matching wooden shells."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "If I were establishing a furniture design studio specializing in Japandi today, these are the people whose work I would investigate most closely.",
+      "after": "The following designers would form a useful starting point for a furniture studio specializing in Japandi."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Another fascinating anecdote concerns the introduction of his Déjà-vu Stool in Milan in 2005. Fukasawa was initially disappointed because his creation had been placed somewhere visitors could actually sit on it rather than prominently displayed as a celebrated design object.",
+      "after": "The introduction of his Déjà-vu Stool in Milan in 2005 illustrates his approach. Fukasawa was initially disappointed because his creation had been placed somewhere visitors could actually sit on it rather than prominently displayed as a celebrated design object."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "This is a profound philosophical foundation for furniture design: an object can achieve extraordinary sophistication while attracting remarkably little attention to itself.",
+      "after": "Here is a principle of furniture design: an object can be sophisticated in its conception while attracting little attention to itself."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The following is a curated research shortlist rather than a numerical ranking of global market influence. I have prioritized originality, design pedigree, manufacturing sophistication and the relevance of their products to Japandi.",
+      "after": "The following shortlist is a research selection, not a ranking of global market influence. The selection emphasizes originality, design pedigree, manufacturing sophistication and relevance to Japandi."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Founded in 1928. A particularly instructive example of translating high-level Japanese craftsmanship into repeatable industrial manufacturing.",
+      "after": "Founded in 1928. Its production illustrates how demanding Japanese craft techniques can be adapted to repeatable industrial manufacture."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "For a furniture designer or manufacturer, I would start with Karimoku Case, Maruni, Miyazaki, Nikari, Ariake and Carl Hansen. Together, they offer an excellent education in the intersection of aesthetics, engineering and commercial production.",
+      "after": "Furniture designers and manufacturers could begin with Karimoku Case, Maruni, Miyazaki, Nikari, Ariake and Carl Hansen. Their work illustrates how aesthetic choices interact with engineering and commercial production."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "I would consider the following a foundational visual and technical curriculum. Some pieces are direct Japanese-Scandinavian hybrids; others belong to the historical traditions from which Japandi developed.",
+      "after": "The following objects form a visual and technical curriculum. Some directly combine Japanese and Scandinavian influences; others belong to the historical traditions from which Japandi developed."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "These examples demonstrate something important about high-end Japandi: <strong>visual simplicity can be the consequence of extraordinary manufacturing complexity.</strong>",
+      "after": "These examples illustrate how <strong>complex manufacturing processes can produce visually simple furniture.</strong>"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "I find the last direction especially promising. A beautifully restrained interior can provide an extraordinary setting for an expressive work of art.",
+      "after": "The last direction offers a promising design possibility: a restrained interior can provide a setting in which an expressive work of art stands out."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "An extraordinary personality to investigate here is Tadao Ando. Before becoming a Pritzker Prize-winning architect, he briefly pursued boxing. He educated himself in architecture largely through reading, travel and direct investigation of buildings, drawing on carpentry skills he had learned as a young man.",
+      "after": "The architect Tadao Ando offers another subject for investigation. Before becoming a Pritzker Prize-winning architect, he briefly pursued boxing. He educated himself in architecture largely through reading, travel and direct investigation of buildings, drawing on carpentry skills he had learned as a young man."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "An especially fascinating technical connection exists between Issey Miyake&#x27;s fashion and modern furniture manufacturing.",
+      "after": "Issey Miyake&#x27;s fashion offers a technical parallel to modern furniture manufacturing."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "These are books I would genuinely want to read in a Japandi interior. Their relevance goes beyond the attractiveness of their covers.",
+      "after": "These books complement a Japandi interior through their ideas as well as their physical appearance."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Tanizaki&#x27;s <em>In Praise of Shadows</em> is particularly useful in this context. His observations encourage the designer to consider what might be lost when every surface is illuminated with equal intensity.",
+      "after": "Tanizaki&#x27;s <em>In Praise of Shadows</em> offers a useful perspective on lighting. His observations encourage the designer to consider what might be lost when every surface is illuminated with equal intensity."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Japanese cuisine and contemporary Nordic cuisine share some intriguing aesthetic and philosophical affinities.",
+      "after": "Japanese cuisine and contemporary Nordic cuisine share several aesthetic and philosophical affinities."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "To understand Japandi in depth, I would study the following milestones beyond the narrower history of furniture.",
+      "after": "The following chronology places Japandi within a broader history of art, architecture, craft and domestic life."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "International communication of Japanese aesthetics",
+      "after": "Introducing Japanese aesthetics to international readers"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Aesthetic investigation of materials and illumination",
+      "after": "An examination of materials, light and shadow"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "International reconsideration of Japanese architecture",
+      "after": "Renewed international interest in Japanese architecture"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Cinematic reconsideration of Swedish domestic culture",
+      "after": "A film that revisits Swedish domestic culture"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Sound understood in relationship to space",
+      "after": "Exploration of the relationship between sound and space"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "Contemporary cinematic celebration of ordinary rituals",
+      "after": "A contemporary film exploring everyday rituals"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "I have not checked current exhibition schedules or showroom access for these locations.",
+      "after": "Current exhibition schedules and showroom access have not been checked."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "After investigating its historical roots, cultural relationships, great personalities and manufacturing techniques, I would define Japandi this way:",
+      "after": "The historical, cultural and technical research suggests the following working definition of Japandi:"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "If this research is to become the foundation of a serious design specialization, rather than simply a source of interior design inspiration, I would develop a comprehensive professional reference library consisting of:",
+      "after": "To support a professional design specialization alongside interior design inspiration, the research could be organized into a reference library covering:"
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "This initial investigation establishes the intellectual and practical framework for such a library. Its historical claims and central examples have been supported with sources, while the compatibility ratings, design intensity scale, assessment tool, culinary combinations and creative forecasts are my own proposed frameworks.",
+      "after": "This investigation supplies the framework for such a library. Sources support its historical claims and central examples; the compatibility ratings, design intensity scale, assessment tool, culinary combinations and creative forecasts are proposed frameworks developed for the research."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The individual biographies, additional manufacturers and cultural parallels would benefit from further dedicated research. In particular, I would like to uncover more documented personal eccentricities, archival correspondence, workshop experiments, failed prototypes and unusual encounters between individual designers.",
+      "after": "The biographies, additional manufacturers and cultural parallels warrant further research, including documented personal eccentricities, archival correspondence, workshop experiments, failed prototypes and unusual encounters between designers."
+    },
+    {
+      "source": "archive-a-formatted.html",
+      "before": "The richest opportunity, in my view, is to move beyond selling or describing Japandi as an aesthetic trend and develop a genuine understanding of the civilization, craftsmanship and artistic thinking that produced it.",
+      "after": "A deeper understanding of the civilizations, craftsmanship and artistic thinking that produced Japandi could enrich the way the style is described, designed and sold."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Reading note: The copy-and-paste export contains image links rather than photograph files. All 128 exported image links are preserved, with linked-picture fields and fallback image searches. Linked images require internet access and may not load if the original host is unavailable. Gallery indicators and citation labels are retained; unavailable image files and unexported citation URLs cannot be reconstructed exactly. Diagrams and the design-profile worksheet are reconstructed from the original response.",
+      "after": "Reading note: The original export contains image links rather than photograph files. All 128 exported links are retained, along with linked-picture fields and alternative image searches. The original linked images require internet access and depend on their hosts. Gallery indicators and citation labels are retained because unavailable image files and unexported citation URLs cannot be reconstructed exactly. Diagrams and the design-profile worksheet have been reconstructed from the original research."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The deeper I investigate Japandi, the more apparent it becomes that the most interesting stories are often hidden behind the familiar names. Cabinetmakers, collectors, industrial engineers, translators, museum curators and even furniture repair specialists have played surprisingly important roles in its development.",
+      "after": "The history of Japandi extends well beyond the familiar names of designers. Cabinetmakers, collectors, industrial engineers, translators, museum curators and furniture repair specialists have all played important roles."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "There is also a more profound discovery: the relationship between Japanese and Nordic design has never been a simple, one-directional exchange. Japanese designers learned from Europeans who had already learned from Japan. Scandinavian furniture-making traditions were subsequently preserved by Japanese craftsmen. American interpretations of Japanese architecture influenced Danish architects.",
+      "after": "Ideas passed between Japanese and Nordic designers in both directions, sometimes through other countries. Japanese designers learned from Europeans who had themselves learned from Japan. Japanese craftspeople later helped preserve Scandinavian furniture-making traditions, and American interpretations of Japanese architecture influenced Danish architects."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "It is a history of ideas traveling around the world, changing as they travel, and sometimes returning to their places of origin in almost unrecognizable forms.",
+      "after": "Ideas changed as they traveled, sometimes returning to their places of origin in forms their originators might scarcely have recognized."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "One of the most remarkable discoveries is the history of <strong>Kitani</strong>, a Japanese furniture manufacturer founded in 1967.",
+      "after": "The history of <strong>Kitani</strong>, a Japanese furniture manufacturer founded in 1967, offers an example of this exchange."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "At that time, much of the furniture used in Japanese welfare facilities was imported from Northern Europe. Japanese manufacturers found its combination of visual lightness, structural strength and functional sophistication difficult to reproduce.",
+      "after": "At the time, Japanese welfare facilities used considerable quantities of furniture imported from Northern Europe. Japanese manufacturers found it difficult to reproduce the combination of visual lightness, structural strength and carefully developed functions."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "By repairing these objects, Japanese craftsmen began to discover the hidden intelligence of Danish construction: the relationships between components, the geometry of joints, the orientation of wood grain and the structural logic of seemingly simple chairs.",
+      "after": "In repairing the furniture, the Japanese craftspeople studied how the parts of a Danish chair worked together, how its joints were shaped, how the grain was oriented and how an apparently simple structure carried weight."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The historical irony is beautiful. Scandinavian design had absorbed Japanese cultural influences, and Japanese craftsmen later helped preserve Scandinavian manufacturing traditions.",
+      "after": "Scandinavian designers had absorbed Japanese cultural influences. Decades later, Japanese craftspeople helped keep Scandinavian manufacturing traditions alive."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "<strong>Lesson for furniture manufacturers:</strong> a collection of damaged historical furniture can be as educational as a collection of museum-quality masterpieces. Disassembly, repair and reverse engineering reveal creative decisions that are invisible in photographs.",
+      "after": "<strong>For furniture manufacturers:</strong> damaged historical furniture can teach as much as museum-quality masterpieces. Taking pieces apart, repairing them and studying their construction reveals decisions that photographs cannot show."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This discovery establishes a much stronger connection than a superficial comparison of photographs. We have an identifiable publication, a historical period, specific readers and identifiable architectural projects.",
+      "after": "The connection rests on more substantial evidence than a resemblance between photographs: a known publication, its historical context, identifiable readers and specific architectural projects."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This is one of the most authoritative starting points for investigating the historical foundations of Japandi. It also suggests that there are hundreds of potentially fascinating historical objects to investigate beyond the handful of furniture classics commonly associated with the style.",
+      "after": "The exhibition is an authoritative starting point for the history of Japandi. It also points toward hundreds of objects worth studying beyond the familiar furniture classics."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Noritsugu Oda is one of the most fascinating personalities missing from the conventional accounts of Japandi.",
+      "after": "Noritsugu Oda rarely appears in conventional accounts of Japandi, despite his contribution to the history of furniture."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Her career represents a particularly interesting cultural triangle: Japan, Britain and Denmark.",
+      "after": "Her career connects the ceramic traditions of Japan, Britain and Denmark."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "For a Japandi designer, her ceramics offer an alternative to perfectly smooth, neutral-colored accessories. They introduce darkness, geological textures and an extraordinary sense of material history.",
+      "after": "Her ceramics offer a Japandi designer an alternative to smooth, neutral-colored accessories. Their dark tones and geological textures suggest the history of the material itself."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "There is something particularly admirable about this anecdote. The designer assumed financial responsibility for an unsuccessful experiment rather than leaving the craftsman to absorb the consequences.",
+      "after": "The designer assumed financial responsibility for the unsuccessful experiment. He did not leave the craftsman to absorb the cost."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Their partnership raises an important question: who deserves credit for the design of an extraordinary piece of furniture?",
+      "after": "Their partnership raises the question of how to divide credit for a piece of furniture between designer and maker."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "He conceived the idea in 1965. Making a sufficiently large wooden circle that could serve as a comfortable and durable structural frame presented extraordinary technical difficulties.",
+      "after": "He conceived the idea in 1965. The challenge was to make a wooden circle large enough to serve as a comfortable structural frame and strong enough to last."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The remarkable thing is that this late-career experiment departed substantially from many of the established forms for which Wegner had already become internationally celebrated.",
+      "after": "With this late-career experiment, Wegner departed from many of the forms that had already won him international recognition."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This is a remarkable example of <strong>platform innovation in furniture manufacturing</strong>.",
+      "after": "This illustrates <strong>platform innovation in furniture manufacturing</strong>."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This opens up a fascinating avenue of furniture design research: the transformation of undervalued or underutilized regional timber through material engineering.",
+      "after": "The process suggests a direction for furniture research: using material engineering to make better use of undervalued or underused regional timber."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The important innovation is that the company changed its purchasing and selection philosophy rather than merely applying a rustic-looking finish.",
+      "after": "The innovation lay in changing how the company purchased and selected material. A rustic-looking finish alone would not have achieved the same result."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The idea of creating related objects from a single tree also suggests an extraordinary contemporary product concept. A family could commission a dining table, several smaller pieces of furniture and a collection of personal objects made from the same timber, creating a material relationship between objects that might eventually belong to different generations.",
+      "after": "A single tree could also supply the material for a contemporary furniture commission. A family might order a dining table, several smaller pieces of furniture and a collection of personal objects, all made from the same timber. In time, those related objects might pass to different generations."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The building&#x27;s extraordinary interior combines an economical structural and material vocabulary with an almost theatrical ceiling resembling clouds.",
+      "after": "Inside, a restrained use of structure and materials contrasts with an almost theatrical ceiling resembling clouds."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "For furniture, that might mean a cabinet with a single extraordinary carved handle, a modest wooden chair with a radically expressive backrest, or a simple table supported by one sculptural structural element.",
+      "after": "In furniture, that might mean a cabinet with one elaborate carved handle, a modest wooden chair with an expressive backrest, or a simple table with a single sculptural support."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "One of the most important historical questions concerns the evolution of Japanese domestic furniture itself.",
+      "after": "How did Japanese domestic furniture itself evolve?"
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "When researching and writing about Japandi, it is important to acknowledge these complexities rather than presenting Japanese design as an isolated and internally homogeneous tradition.",
+      "after": "An account of Japandi must recognize these complexities. Japanese design is neither isolated from other cultures nor uniform within its own."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "I have expanded the original collection with pieces that illuminate different aspects of the Japanese-Nordic design relationship, together with adjacent masterpieces that offer valuable creative and technical lessons.",
+      "after": "This expanded collection includes pieces that illuminate different aspects of the Japanese-Nordic design relationship, along with works from related traditions that offer creative and technical lessons."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "The selection includes direct collaborations, historical precursors and intentionally contrasting artistic experiments. I would investigate the construction of each object rather than attempting to imitate its exterior appearance.",
+      "after": "The selection includes direct collaborations, historical precursors and artistic experiments chosen for contrast. Study how each object was built before considering how to adapt its appearance."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "One of the most important discoveries from studying these designers is that each possessed a characteristic creative method.",
+      "after": "Each designer studied here developed a characteristic way of working."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "For example, an interior can be extremely Japanese in its spatial organization, highly Scandinavian in its furniture ergonomics, technologically sophisticated in its construction and surprisingly colorful.",
+      "after": "An interior, for example, can draw heavily on Japanese spatial organization and Scandinavian furniture ergonomics while using sophisticated construction techniques and vivid color."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "One actual documented cross-disciplinary connection is particularly fascinating.",
+      "after": "There is a documented connection between these creative disciplines."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "This suggests a remarkable opportunity for furniture designers and showrooms: commission original music that interacts with the architecture, materials and activities of a particular interior.",
+      "after": "Furniture designers and showrooms could commission music conceived in relation to the architecture, materials and activities of an interior."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "These profiles remain a research agenda. I have not completed full archival biographies of every individual listed here.",
+      "after": "These profiles outline subjects for further research. Full archival biographies have yet to be completed for every person listed here."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Rather than publishing interchangeable articles about current decorating trends, the company could tell extraordinary stories about human creativity, ingenious manufacturing solutions, artistic discoveries and the evolution of the home.",
+      "after": "The company could distinguish its publication from conventional articles about decorating trends by writing about human creativity, ingenious manufacturing solutions, artistic discoveries and changes in domestic life."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "What fascinates me most is that the greatest designers in this tradition were seldom trying to make something look minimalist. They were trying to solve interesting problems, discover something about human existence, understand their materials more deeply, or give physical expression to an original idea.",
+      "after": "The designers in this tradition were seldom trying to make something look minimalist. They were solving problems, exploring aspects of human life, trying to understand their materials or finding a physical form for an original idea."
+    },
+    {
+      "source": "archive-b-formatted.html",
+      "before": "Simplicity was frequently the result of that investigation. It was rarely its entire purpose.",
+      "after": "Simplicity often emerged from the work; it was rarely the sole purpose."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The third investigation approaches Japandi through the creative intelligence of individual designers, the circumstances in which extraordinary objects were conceived, and the technical discoveries that made those objects possible.",
+      "after": "The third investigation examines how individual designers worked, how they conceived their objects and which technical discoveries made those objects possible."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "A distinction will become increasingly important: studying a great designer&#x27;s work is different from studying how that designer thinks.",
+      "after": "Studying a designer&#x27;s work and studying how that designer thinks are different undertakings."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The first approach provides visual inspiration. The second can change one&#x27;s own creative abilities.",
+      "after": "The first supplies visual inspiration; the second can change how a designer approaches a problem."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "This distinction allows us to expand our investigation considerably without inventing historical connections.",
+      "after": "These categories broaden the investigation without implying historical connections where none have been established."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Some furniture designers spend their careers attempting to perfect the chair. Nanna Ditzel questioned whether the conventional chair needed to exist in its familiar form at all.",
+      "after": "Many furniture designers spend their careers refining the chair. Nanna Ditzel questioned the need for its familiar form."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "She removed the conventional sofa, armchairs and coffee table. In their place, she introduced a continuous landscape of upholstered cushions at different heights, allowing the inhabitants to sit, lie down, lean, move and interact in unconventional ways.",
+      "after": "She removed the sofa, armchairs and coffee table, replacing them with a continuous arrangement of upholstered cushions at different heights. The inhabitants could sit, lie down, lean, move about and interact in ways conventional furniture discouraged."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "According to her daughter Dennie, Ditzel believed that reclining comfortably encouraged better thinking. Her furniture experiments were therefore also experiments in human cognition and social behavior.",
+      "after": "According to her daughter Dennie, Ditzel believed that people thought better when they could recline comfortably. She was investigating the effects of furniture on thought and social behavior."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "This is an intriguing parallel with traditional Japanese domestic life, where furniture and bodily positions often differ fundamentally from conventional European seating arrangements. I have not established a direct Japanese influence on her Stairscapes.",
+      "after": "Traditional Japanese domestic life offers a parallel, since its furniture and customary postures often differ from those of European seating. Direct Japanese influence on Ditzel&#x27;s Stairscapes has not been established."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Jørgen died the following year. Nanna continued independently, developing an extraordinary career encompassing textiles, experimental interiors, furniture and industrial design.",
+      "after": "Jørgen died the following year. Nanna continued working independently in textiles, experimental interiors, furniture and industrial design."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Her career demonstrates the intellectual benefits of working across multiple creative disciplines. Jewelry taught her about structure, ornament and the human body. Textiles taught her about color and texture. Furniture allowed these discoveries to become spatial.",
+      "after": "Working across several disciplines gave Ditzel different ways to approach a design problem. Jewelry taught her about structure, ornament and the body; textiles, about color and texture. In furniture, she could put these discoveries to work in three-dimensional space."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "She investigated how these patterns interacted with sunlight and how their openings allowed air and light to pass through architectural surfaces.",
+      "after": "She studied the patterns in sunlight and observed how their openings admitted air and light through architectural surfaces."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "An architecturally inspired pattern can perform several functions simultaneously. It can reduce visual weight, allow ventilation, transmit light, introduce ornament and change how an object frames the human body.",
+      "after": "A pattern borrowed from architecture can make furniture look lighter, admit air and light, provide ornament and change the way the object frames the body."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Rather than beginning with an attractive arrangement of rectangular shelves, I would follow a Klint-inspired investigation.",
+      "after": "A designer following Klint&#x27;s method could begin by studying the objects to be stored before drawing an arrangement of rectangular shelves."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The most fascinating detail is that Ericson herself had originally favored restrained, neutral and sparsely furnished interiors. Her encounter with Frank helped transform her design philosophy.",
+      "after": "Ericson herself had once favored restrained, neutral, sparsely furnished interiors. Working with Frank helped change her design philosophy."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "I would call this approach <strong>open-ended Japandi</strong>.",
+      "after": "One possible name for this approach is <strong>open-ended Japandi</strong>."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Watanabe lived for more than a century, witnessing the extraordinary transformation of Japan from an industrializing country into one of the world&#x27;s most technologically advanced design cultures.",
+      "after": "Watanabe lived for more than a century, during which Japan changed from an industrializing country into one of the world&#x27;s most technologically advanced design cultures."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Interestingly, the name was attributed to its resemblance rather than chosen by Watanabe himself.",
+      "after": "Others gave the design its name because of its resemblance; Watanabe did not choose it himself."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "Yoshimura&#x27;s life involved an extraordinary relationship between Japanese and American architectural culture.",
+      "after": "Yoshimura&#x27;s career brought Japanese and American architectural traditions into contact."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "It acquired extraordinary international visibility when chairs of this design were used in the 1960 televised presidential debate between John F. Kennedy and Richard Nixon.",
+      "after": "The chair attracted international attention in 1960, when chairs of this design appeared in the televised presidential debate between John F. Kennedy and Richard Nixon."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "This is another remarkable example of Japanese craftsmen contributing to the continuing evolution of Danish furniture design.",
+      "after": "Here again, Japanese craftspeople contributed to the continuing development of Danish furniture design."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The first two supplements concentrated heavily on seating. I have deliberately expanded the selection to include cabinets, tables, sofas, shelves, movable furniture and domestic storage.",
+      "after": "The first two supplements concentrated on seating. This collection extends the selection to cabinets, tables, sofas, shelves, movable furniture and domestic storage."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "I would organize each full-length entry according to the following thirteen dimensions:",
+      "after": "Each proposed full-length entry would examine the following thirteen aspects:"
+    },
+    {
+      "source": "archive-c.html",
+      "before": "This is a particularly fertile creative territory for Japandi. The restraint of the room does not have to determine the character of every concealed surface.",
+      "after": "A Japandi interior may offer room for experiments with concealed surfaces. The restraint of the room need not determine their character."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "One of the most exciting possibilities is to combine methods associated with different designers.",
+      "after": "A designer can also experiment with combining the methods associated with different designers."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "If I had to select the ten discoveries that most significantly expanded our understanding, I would choose these.",
+      "after": "The following ten discoveries stand out for what they reveal about furniture design."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "The atlas has reached its intended approximate numerical scale. However, I have developed full thirteen-dimension analytical dossiers for six objects in this round, rather than for every cataloged piece. A definitive encyclopedia would require completing the remaining dossiers, reconciling duplicate models, verifying edition-specific materials and dimensions, and investigating original engineering records. Some personal anecdotes and manufacturing histories still rely on institutional or manufacturer accounts rather than independently examined archival correspondence.",
+      "after": "The atlas has reached its approximate intended size. Six objects have full dossiers covering thirteen aspects; the other cataloged pieces still need comparable treatment. A definitive encyclopedia would also require reconciling duplicate models, verifying the materials and dimensions of specific editions, and examining original engineering records. Some anecdotes and manufacturing histories rely on institutional or manufacturer accounts and have yet to be checked against archival correspondence."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "I would concentrate on furniture anatomy, exploring the individual design elements from which complete objects are constructed:",
+      "after": "The next proposed investigation concerns furniture anatomy: the individual design elements from which complete objects are constructed."
+    },
+    {
+      "source": "archive-c.html",
+      "before": "We have investigated how great designers discovered their ideas. The next step is to investigate the physical vocabulary through which those ideas became objects.",
+      "after": "Having examined how designers arrived at their ideas, the research turns toward the physical components through which those ideas became objects."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Research assessment and roadmap · restored reference edition",
+      "after": "Research assessment and roadmap · edited reference edition"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "3. An additional investigation I would strongly recommend: Japandi&#x27;s contradictions",
+      "after": "3. An additional investigation: Japandi&#x27;s contradictions"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "4. What I would ultimately create from this research",
+      "after": "4. The proposed professional reference library"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "We have completed a substantial investigation, but I would recommend <strong>one more major round of research before declaring the Japandi research project complete.</strong>",
+      "after": "The first two investigations established a substantial foundation. <strong>One more major round of research was proposed before the project could be considered complete.</strong>"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The first two investigations established an extensive cultural, historical, philosophical and technical foundation. We now have 91 sections of research. However, the coverage is uneven in certain areas, and there are several potentially extraordinary discoveries still waiting to be made.",
+      "after": "The first two investigations contain 91 sections on history, culture, philosophy and technique. Some subjects have received more attention than others."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would change the nature of the investigation at this point. Rather than continuing to accumulate general information about Japandi, I would pursue specific research questions with greater depth and precision.",
+      "after": "The next investigations should narrow their questions and examine the evidence in more depth."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "My qualitative estimates of research coverage relative to a comprehensive professional knowledge base, rather than measured completion statistics.",
+      "after": "These are qualitative estimates of how much ground the research has covered, not measured completion statistics."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "For an ordinary article about Japandi, we already have vastly more material than necessary. For developing genuine subject expertise and a distinctive furniture design and manufacturing practice, I would continue.",
+      "after": "The existing material is ample for an introductory article. A professional furniture design and manufacturing practice requires more specialized knowledge."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This would concentrate on personalities whose creative methods, unusual lives and artistic discoveries we have yet to investigate adequately.",
+      "after": "This investigation would examine designers whose lives, working methods and discoveries have received insufficient attention."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would also investigate designers&#x27; marriages, friendships, rivalries, disagreements, commercial failures, personal obsessions, workshop habits and intellectual influences wherever credible documentation exists.",
+      "after": "Where credible records survive, the investigation would also examine designers&#x27; marriages, friendships, rivalries, disagreements, commercial failures, obsessions, workshop habits and intellectual influences."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "We have already identified 39 important objects across the two investigations. I would expand this collection to approximately 100–150 pieces.",
+      "after": "The first two investigations identified 39 important objects. The proposed collection would extend to approximately 100–150 pieces."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This would become a genuine professional furniture design reference library.",
+      "after": "The collection would serve as a reference for furniture designers."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "<strong>I consider this one of the most valuable remaining investigations for practical purposes.</strong>",
+      "after": "<strong>For someone designing furniture, this is one of the most useful remaining investigations.</strong>"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "We have studied finished furniture. Now we need to understand its individual anatomical components and the almost infinite ways they can be combined.",
+      "after": "The earlier research examined finished furniture. The next step is to study its individual components and the many ways a designer can combine them."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would develop a comprehensive taxonomy of furniture components, including their visual variations, structural implications, manufacturing requirements and compatibility with other components.",
+      "after": "The proposed taxonomy would classify furniture components by form, structural function, manufacturing requirements and compatibility with other components."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Eventually, this could become a <strong>generative design grammar for Japandi furniture</strong>, allowing designers to systematically explore original combinations rather than imitate existing products.",
+      "after": "The resulting <strong>generative design grammar for Japandi furniture</strong> could help designers systematically explore original combinations instead of copying existing products."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "We have explained the major manufacturing principles, but there is considerably more technical knowledge to acquire.",
+      "after": "The earlier research introduced the major manufacturing principles. It did not examine their technical details exhaustively."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would also investigate factory tours, technical videos, patents, historical production drawings, woodworking publications and interviews with engineers and craftsmen.",
+      "after": "Factory tours, technical videos, patents, historical production drawings, woodworking publications and interviews with engineers and craftspeople could supply further evidence."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "We have identified many leading manufacturers. We have yet to study them as businesses and creative organizations in sufficient depth.",
+      "after": "The earlier research identified many leading manufacturers. Their business models and design practices deserve closer examination."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would conduct dedicated investigations of approximately 30–50 companies, examining their:",
+      "after": "The proposed study would examine approximately 30–50 companies, focusing on their:"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This research would be especially useful for establishing how a custom millwork manufacturer could differentiate itself within the broader design market.",
+      "after": "For a custom millwork manufacturer, the research could reveal ways to develop a distinctive position in the design market."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This is perhaps the most intellectually underdeveloped area in conventional Japandi literature.",
+      "after": "The psychology of interiors is often treated superficially in writing about Japandi."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would investigate the research surrounding environmental psychology, neuroaesthetics, sensory perception, biophilic design, visual complexity, material perception, cognitive load, spatial organization and emotional attachment to objects.",
+      "after": "Relevant fields include environmental psychology, neuroaesthetics, sensory perception, biophilic design, visual complexity, material perception, cognitive load, spatial organization and emotional attachment to objects."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "We should distinguish scientifically supported findings from fashionable wellness claims. I would be especially interested in evidence that could inform actual furniture design decisions.",
+      "after": "The investigation should separate findings supported by research from fashionable wellness claims and identify evidence that can guide furniture design."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Given the potential application to Ivenko, I would eventually devote a separate investigation to each major category of custom furniture and architectural millwork.",
+      "after": "For a custom furniture and architectural millwork practice such as Ivenko, each major category warrants a separate investigation."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "3. An additional investigation I would strongly recommend: Japandi&#x27;s contradictions",
+      "after": "3. An additional investigation: Japandi&#x27;s contradictions"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would therefore deliberately investigate arguments against Japandi and certain forms of minimalism.",
+      "after": "The research should therefore examine arguments against Japandi and certain forms of minimalism."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "This investigation could produce some of the most original and intellectually engaging material in the entire research project.",
+      "after": "These questions could reveal contradictions that conventional accounts of Japandi overlook."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "It would also help us avoid repeating the conventional promotional clichés surrounding Japandi.",
+      "after": "They would also help distinguish design criticism from promotional language."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "4. What I would ultimately create from this research",
+      "after": "4. The proposed professional reference library"
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Rather than allowing the research to become an increasingly unwieldy collection of documents, I would organize it into a structured professional knowledge base.",
+      "after": "A structured professional reference would make the growing collection easier to use."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "I would combine the additional biographical investigations with the expanded furniture masterpiece collection, since the stories of the designers and the stories of their objects naturally enrich each other.",
+      "after": "The proposed third supplement would combine biographies with an expanded collection of furniture masterpieces. Studying the designers alongside their objects helps explain how ideas became physical forms."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "After that, I would conduct a dedicated investigation into the anatomy and grammar of furniture design, followed by advanced manufacturing research.",
+      "after": "The proposed sequence then moves to furniture anatomy and design grammar, followed by advanced manufacturing research."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "Before consolidating everything into a definitive master reference, I would also conduct a rigorous source-verification audit of both existing supplements. Some historical anecdotes still rely on manufacturers&#x27; own accounts, certain cultural connections are interpretive, and the original image and citation recovery limitations remain unresolved.",
+      "after": "Both existing supplements also need a rigorous source audit before consolidation into a definitive reference. Some historical anecdotes still rely on manufacturers&#x27; own accounts, certain cultural connections are interpretive, and the original image and citation recovery limitations remain unresolved."
+    },
+    {
+      "source": "archive-r-formatted.html",
+      "before": "The remaining research could be even more valuable than what we have already accomplished because it would transform our cultural understanding into practical creative capabilities.",
+      "after": "The remaining investigations would connect the cultural history to the practical work of designing and making furniture."
+    }
+  ]
+}
