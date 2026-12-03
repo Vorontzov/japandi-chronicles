@@ -78,12 +78,7 @@
     "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg": "HTTP Error 404: Not Found"
   },
   "complete": false,
-  "display_previews": {
-    "https://mdpi-res.com/ijerph/ijerph-20-06351/article_deploy/html/images/ijerph-20-06351-g002.png": "assets/documentary/e895de00a6c275170c39439ea104873482baec67cab63e9c078cef0a5f609bd9.jpg",
-    "https://mdpi-res.com/ijerph/ijerph-14-00773/article_deploy/html/images/ijerph-14-00773-g003.png": "assets/documentary/4f85a011fb3c4df962272f7b2c7ed7b94b68e1224b1982513dfb680570423b15.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/1/16/Takayama%2C_Part_II_-_Takayama6392.jpg": "assets/documentary/82c3edf9e2465f911466b4bef837c868a6e77738b446ea1372cb24c8901400a5.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/9/96/Finn_Juhls_FJ-sk%C3%A6nk_%281955%29.JPG": "assets/documentary/df04bab731bded14fee9da8c0723e5b1f7202c92281ec660f4b18369ea5aa4b4.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sauna_ladle_and_bucket.jpg": "assets/documentary/fe6f2400d3b7c0bea7d696c51ad2c80cce2ed784b21bc47b4b4f6f4bf209a5ca.jpg"
-  },
-  "note": "Original downloads are exact bytes. Wikimedia previews may be resized locally from the same original. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
+  "display_previews": {},
+  "fallback_used": {},
+  "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
 }
