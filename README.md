@@ -1,4 +1,4 @@
-# The Japandi Chronicles
+# Japandi: The Art of Japanese and Scandinavian Design
 
 A dependency-free static site for GitHub Pages.
 
