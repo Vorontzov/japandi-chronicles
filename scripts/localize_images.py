@@ -206,6 +206,22 @@ def run():
                 print("Pending variant:", url, exc, flush=True)
     # Preserve remote paths for unresolved assets until a verified copy is available.
     # Never replace a missing image with a different subject or a placeholder.
+    # A verified 1280px copy of the identical photograph is available from Commons.
+    # Use it only if the original is unavailable; record the resolution limitation.
+    fallback_sources = {
+        "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg/1280px-Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+    }
+    fallback_used = dict(prior.get("fallback_used", {}))
+    for original, alternate in fallback_sources.items():
+        if original in requested and original not in mapping:
+            try:
+                mapping[original] = fetch(alternate)
+                mapping[alternate] = mapping[original]
+                fallback_used[original] = {"downloaded_from": alternate, "local_path": mapping[original], "note": "Same photograph, 1280px Commons derivative; full-resolution original unavailable during recovery."}
+                errors.pop(original, None)
+            except Exception as exc:
+                errors[original] = str(exc)
+                print("Verified alternate also unavailable:", alternate, exc, flush=True)
     # Preserve full-resolution files for zoom; serve a smaller same-image preview.
     previews = {}
     for url in requested:
@@ -230,7 +246,8 @@ def run():
         "download_errors": {u: errors.get(u, "not recovered in this run") for u in remaining},
         "complete": not remaining,
         "display_previews": previews,
-        "note": "Original downloads are exact bytes. Wikimedia previews may be resized locally from the same original. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
+        "fallback_used": fallback_used,
+        "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
     }
     MANIFEST.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     summary = f"### Documentary image localization\n\n- Resolved this run: {len(requested) - len(remaining)} image URLs\n- Remaining remote image URLs: {len(remaining)}\n- Verified local asset paths: {len(set(mapping.values()))}\n\n"
