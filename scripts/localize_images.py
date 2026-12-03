@@ -136,7 +136,8 @@ def make_preview(path, width):
             image.convert("RGB").save(out, "JPEG", quality=91, optimize=True, **params)
         return save_bytes(out.getvalue())[0]
 
-def rewrite(page, mapping):
+def rewrite(page, mapping, previews=None):
+    previews = previews or {}
     def change_attr(m):
         name, quote, raw = m.groups()
         value = html.unescape(raw)
@@ -148,7 +149,7 @@ def rewrite(page, mapping):
                     parts.append(" ".join([mapping.get(fields[0], fields[0])] + fields[1:]))
             new = ", ".join(parts)
         else:
-            new = mapping.get(value, value)
+            new = previews.get(value, mapping.get(value, value)) if name.lower() in ('src', 'data-src') else mapping.get(value, value)
         if new == value:
             return m.group()
         return name + "=" + quote + html.escape(new, quote=True) + quote
@@ -160,7 +161,7 @@ def rewrite(page, mapping):
             url = html.unescape(raw)
             if url not in mapping:
                 return m.group()
-            return "content=" + quote + html.escape(BASE + mapping[url], quote=True) + quote
+            return "content=" + quote + html.escape(BASE + previews.get(url, mapping[url]), quote=True) + quote
         return CONTENT.sub(replace, tag)
     return META.sub(lambda m: change_meta(m.group()), IMAGE_TAG.sub(lambda m: ATTR.sub(change_attr, m.group()), page))
 
@@ -205,7 +206,20 @@ def run():
                 print("Pending variant:", url, exc, flush=True)
     # Preserve remote paths for unresolved assets until a verified copy is available.
     # Never replace a missing image with a different subject or a placeholder.
-    rewritten = {p: rewrite(s, mapping) for p, s in pages.items()}
+    # Preserve full-resolution files for zoom; serve a smaller same-image preview.
+    previews = {}
+    for url in requested:
+        if url in mapping:
+            try:
+                previews[url] = make_preview(mapping[url], 1440)
+            except Exception as exc:
+                print('Preview unavailable:', url, exc, flush=True)
+    rewritten = {p: rewrite(s, mapping, previews) for p, s in pages.items()}
+    # Keep Article structured-data image URLs on the same site as well.
+    for p, page in rewritten.items():
+        for url, local in mapping.items():
+            page = page.replace('"image":' + json.dumps(url), '"image":' + json.dumps(BASE + previews.get(url, local)))
+        rewritten[p] = page
     remaining = sorted(referenced_urls(rewritten))
     for p, s in rewritten.items():
         if s != pages[p]:
@@ -215,6 +229,7 @@ def run():
         "remaining_remote_urls": remaining,
         "download_errors": {u: errors.get(u, "not recovered in this run") for u in remaining},
         "complete": not remaining,
+        "display_previews": previews,
         "note": "Original downloads are exact bytes. Wikimedia previews may be resized locally from the same original. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
     }
     MANIFEST.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

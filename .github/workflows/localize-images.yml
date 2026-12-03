@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/localize-images.yml'
+      - 'scripts/localize_images.py'
   workflow_dispatch:
 permissions:
   contents: write
@@ -69,4 +70,5 @@ jobs:
               print('COMPLETE: no remote displayed image URLs remain.')
           else:
               print('PARTIAL: saved valid files; remote URLs remaining:',len(m['remaining_remote_urls']))
+              raise SystemExit(1)
           PY
