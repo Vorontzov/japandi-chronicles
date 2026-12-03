@@ -30,6 +30,7 @@
     "https://upload.wikimedia.org/wikipedia/commons/9/96/Finn_Juhls_FJ-sk%C3%A6nk_%281955%29.JPG": "assets/documentary/fcf4b8a868dae51b1de51dc4c0887dcfdacba28cf70d7a269f56bda2b59fd9a1.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/9/9b/Paolo_Monti_-_Servizio_fotografico_(Milano%2C_1957)_-_BEIC_6365787.jpg": "assets/documentary/ae9f70085c45ad667c09664078b33687e0a1af701cefa9c0f1f59548612eab16.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/a/ac/Y_Ekstroem_Lamino.jpg": "assets/documentary/fb89eb54b0158b867ad592a4f07bb8b4842506987b695b80cdfcbc9ff8cafcf1.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg": "assets/documentary/d96539264e831ca5dc7731bf4a7ec46757e6eec4ed89504d92343908de9dc6f6.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/b/b3/Safari_chair_Kaare_Klint.jpg": "assets/documentary/3ce3244a1507e957e7cf4c824bc8066c0c8339c08512e49e239e4c14c6a0f531.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hans_Wegner_Round_Chair.jpg": "assets/documentary/27252c7fc1aaced3c6a22ec4fa903b59fb30f705edd081f8da720e7d17bb91fd.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kumiko.jpg": "assets/documentary/312718fb356dbb17bb6f516f4685d93db10b9a18ddc04536b15b517a7a673fad.jpg",
@@ -71,19 +72,20 @@
     "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/George_Nakashima_House%2C_Finishing_Shop.JPG/1280px-George_Nakashima_House%2C_Finishing_Shop.JPG": "assets/documentary/ecd8b688169c5ddd1d2d7c2208a6b109ad3b77b1d314a7e478e40dd71db395e4.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg/1280px-160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg": "assets/documentary/fccc16af5bb736d81bf8695e582832bb8a1726f32aa869131512cac8fc01aab8.jpg"
   },
-  "remaining_remote_urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/a/af/Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg"
-  ],
+  "remaining_remote_urls": [],
   "download_errors": {},
-  "complete": false,
-  "display_previews": {},
+  "complete": true,
+  "display_previews": {
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg": "assets/documentary/c10b4ee9f51111b8f7ec73f9d6250e96f239624d7200fdd22c71fb995692f722.jpg"
+  },
   "fallback_used": {},
-  "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference.",
+  "omitted_optional_images": [],
   "retired_unavailable_sources": [
     {
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
       "reason": "Original and same-image thumbnail both returned HTTP 404 on GitHub Actions."
     }
-  ]
+  ],
+  "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
 }
