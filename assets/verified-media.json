@@ -342,6 +342,60 @@
       "source": "https://patents.google.com/patent/US1757527A/en",
       "src": "https://patentimages.storage.googleapis.com/ef/53/02/ca2e4e3bc157e1/US1757527-drawings-page-1.png",
       "original": "https://patentimages.storage.googleapis.com/ef/53/02/ca2e4e3bc157e1/US1757527-drawings-page-1.png"
+    },
+    "sento": {
+      "title": "Kodakara-yu public bathhouse, Edo-Tokyo Open Air Architectural Museum, 2021",
+      "credit": "WikiTaro",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg"
+    },
+    "saunabucket": {
+      "title": "Finnish sauna ladle and bucket, 2016",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sauna_ladle_and_bucket.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sauna_ladle_and_bucket.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sauna_ladle_and_bucket.jpg"
+    },
+    "takayama": {
+      "title": "Traditional tatami room with a courtyard view in Takayama, 2025",
+      "credit": "lumoplank",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Takayama,_Part_II_-_Takayama6392.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Takayama%2C_Part_II_-_Takayama6392.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Takayama%2C_Part_II_-_Takayama6392.jpg"
+    },
+    "juhlsideboard": {
+      "title": "Finn Juhl's FJ Sideboard (1955), with colored drawers exposed; photographed in 2012",
+      "credit": "Tjalland",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Finn_Juhls_FJ-sk%C3%A6nk_(1955).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Finn_Juhls_FJ-sk%C3%A6nk_%281955%29.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Finn_Juhls_FJ-sk%C3%A6nk_%281955%29.JPG"
+    },
+    "woodtabletrial": {
+      "title": "The exposed hinoki table and cloth-covered comparison table in the Mokuzai Kaikan experiment",
+      "credit": "Harumi Ikei, Hyunju Jo and Yoshifumi Miyazaki, 2023, Figure 2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.mdpi.com/1660-4601/20/14/6351",
+      "original": "https://mdpi-res.com/ijerph/ijerph-20-06351/article_deploy/html/images/ijerph-20-06351-g002-550.jpg",
+      "src": "https://mdpi-res.com/ijerph/ijerph-20-06351/article_deploy/html/images/ijerph-20-06351-g002-550.jpg"
+    },
+    "woodfinishtrial": {
+      "title": "Five white-oak surfaces used in the 2017 tactile experiment",
+      "credit": "Harumi Ikei, Chorong Song and Yoshifumi Miyazaki, 2017, Figure 3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.mdpi.com/1660-4601/14/7/773",
+      "original": "https://mdpi-res.com/ijerph/ijerph-14-00773/article_deploy/html/images/ijerph-14-00773-g003-550.jpg",
+      "src": "https://mdpi-res.com/ijerph/ijerph-14-00773/article_deploy/html/images/ijerph-14-00773-g003-550.jpg"
     }
   },
   "placements": {
@@ -596,6 +650,92 @@
         "story-2",
         "museum"
       ]
+    ],
+    "21": [
+      [
+        "story-1",
+        "sento"
+      ],
+      [
+        "story-1",
+        "saunabucket"
+      ],
+      [
+        "story-2",
+        "stool"
+      ],
+      [
+        "story-6",
+        "shaker"
+      ]
+    ],
+    "22": [
+      [
+        "story-2",
+        "takayama"
+      ],
+      [
+        "story-3",
+        "akari"
+      ],
+      [
+        "story-5",
+        "katsura"
+      ]
+    ],
+    "23": [
+      [
+        "story-2",
+        "katsura"
+      ],
+      [
+        "1. Solid and void",
+        "kumiko"
+      ],
+      [
+        "4. Rhythm and interruption",
+        "butterfly"
+      ],
+      [
+        "10. Stillness and movement",
+        "juhlsideboard"
+      ]
+    ],
+    "24": [
+      [
+        "story-1",
+        "woodtabletrial"
+      ],
+      [
+        "story-3",
+        "woodfinishtrial"
+      ],
+      [
+        "story-5",
+        "home"
+      ],
+      [
+        "story-6",
+        "leklint"
+      ]
+    ],
+    "25": [
+      [
+        "story-1",
+        "stool"
+      ],
+      [
+        "story-3",
+        "factory"
+      ],
+      [
+        "story-4",
+        "shop"
+      ],
+      [
+        "story-5",
+        "nakashima"
+      ]
     ]
   },
   "covers": [
@@ -618,7 +758,12 @@
     "chieftain",
     "plane",
     "shop",
-    "museum"
+    "museum",
+    "stool",
+    "takayama",
+    "juhlsideboard",
+    "woodtabletrial",
+    "factory"
   ],
   "hero": "home",
   "policy": "Only images supported by identified archival or photographic source records. Original research references retained as links; computer-drawn editorial artwork is not displayed."

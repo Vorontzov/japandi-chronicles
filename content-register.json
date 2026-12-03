@@ -413,55 +413,98 @@
     },
     {
       "part": 21,
-      "title": "Inside the Anatomy of Furniture",
-      "category": "Craft",
+      "title": "What Japanese and Nordic Designers Learn from Each Other",
+      "category": "Contemporary",
       "file": "part-21.html",
       "source_sections": [
-        "D01",
-        "D02",
-        "D03",
-        "D04",
-        "D05",
-        "D06",
-        "D07",
-        "D08",
-        "D09",
-        "D10",
-        "D11",
-        "D12",
-        "D13",
-        "D14"
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
       ],
-      "word_count": 4051,
-      "research_supplement": "IV",
-      "status": "Foundation installment",
+      "word_count": 1546,
       "image_reference": {
-        "caption": "Alvar Aalto's Stool 60",
+        "caption": "Alvar Aalto's Stool 60, designed 1933, photographed at Millesgården in 2026",
         "url": "assets/documentary/ae1f940417d9dae76e769ac794703eb5a732a8aa7638e85726b0854f11068394.jpg",
         "source": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto._Stool_60.jpg"
       }
     },
     {
       "part": 22,
-      "title": "The Small Space Between Two Doors",
-      "category": "Craft",
+      "title": "Four Approaches to Japandi Interiors",
+      "category": "Architecture",
       "file": "part-22.html",
       "source_sections": [
-        "D15",
-        "D16",
-        "D17",
-        "D18",
-        "D19",
-        "D20",
-        "D21",
-        "D22",
-        "D23",
-        "D24",
-        "D25",
-        "D26"
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10"
       ],
-      "word_count": 1723,
-      "research_supplement": "IV"
+      "word_count": 1869,
+      "image_reference": {
+        "caption": "Traditional tatami room with a courtyard view in Takayama, 2025",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Takayama%2C_Part_II_-_Takayama6392.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Takayama,_Part_II_-_Takayama6392.jpg"
+      }
+    },
+    {
+      "part": 23,
+      "title": "The Design Language of Japandi",
+      "category": "Design lab",
+      "file": "part-23.html",
+      "source_sections": [
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "word_count": 2251,
+      "image_reference": {
+        "caption": "Finn Juhl's FJ Sideboard (1955), with colored drawers exposed; photographed in 2012",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Finn_Juhls_FJ-sk%C3%A6nk_%281955%29.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Finn_Juhls_FJ-sk%C3%A6nk_(1955).JPG"
+      }
+    },
+    {
+      "part": 24,
+      "title": "The Room and the Human Mind",
+      "category": "Lifestyle",
+      "file": "part-24.html",
+      "source_sections": [
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "word_count": 2363,
+      "image_reference": {
+        "caption": "The exposed hinoki table and cloth-covered comparison table in the Mokuzai Kaikan experiment",
+        "url": "https://mdpi-res.com/ijerph/ijerph-20-06351/article_deploy/html/images/ijerph-20-06351-g002-550.jpg",
+        "source": "https://www.mdpi.com/1660-4601/20/14/6351"
+      }
+    },
+    {
+      "part": 25,
+      "title": "The Long Life of Furniture",
+      "category": "Reflections",
+      "file": "part-25.html",
+      "source_sections": [
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "word_count": 2186,
+      "image_reference": {
+        "caption": "Artek Stool 60 production, 1937",
+        "url": "assets/documentary/05fd8d3941d8449336d2604bf152b6b881eeeb247a76ef6c2a5863a477892f11.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Artek_Stool.jpg"
+      }
     }
   ],
   "source_documents": {
@@ -1538,7 +1581,88 @@
     "https://www.google.com/search?tbm=isch&q=Built-In+Furniture%3A+Smart%2C+Tailored+Design+by+Nala+Studio+Architects+-+Nala+Studio+Architects",
     "https://www.google.com/search?tbm=isch&q=Ma%C3%9Fm%C3%B6bel+%26+Innenausbau+Berlin+-+Furnimo",
     "https://www.google.com/search?tbm=isch&q=DORMITORIO+MODERNO+NATIV%7C+HABITACIONES+DE+MATRIMONIO",
-    "https://www.google.com/search?tbm=isch&q=Reception+wellness+spa+architecture+building+%7C+Premium+Photo+-+rawpixel"
+    "https://www.google.com/search?tbm=isch&q=Reception+wellness+spa+architecture+building+%7C+Premium+Photo+-+rawpixel",
+    "https://www.artek.fi/en/stories/kiulu-bench-from-bathhouse-to-sauna-and-beyond",
+    "https://www.artek.fi/en/collections/fin-jpn-friendship-collection",
+    "https://www.artek.fi/en/stories/jo-nagasakas-coloring-meets-artek-classics-as-part-of-the-fin-jpn-friendship-collection",
+    "https://miyazakiisu.co.jp/en/",
+    "https://miyazakichair.com/portfolio-item/dc11/",
+    "https://miyazakichair.com/portfolio-item/dc11-wooden-back/",
+    "https://www.oeo.dk/work/the-koshido-cabinet",
+    "https://www.oeo.dk/work/ita-dining-table-and-bench",
+    "https://www.andtradition.com/products?family=ita",
+    "https://nikari.fi/products/chairs%2Clinea-collection/linea-akademia/",
+    "https://nikari.fi/products/linea-collection%2Clounge-chair-sofas/akademia-lounge-chair/",
+    "https://www.karimoku-case.com/furniture/n-ct01/",
+    "https://normcph.com/project/kinuta-terrace/",
+    "https://www.karimoku-case.com/case_studies/kinuta-project/",
+    "https://www.karimoku-case.com/furniture/n-s01/",
+    "https://normcph.com/project/archipelago-house/",
+    "https://normcph.com/project/n-pl01-pendant-lamp/",
+    "https://www.karimoku-case.com/case_studies/archipelago-house/",
+    "https://www.claessonkoivistorune.se/projects/k5-tokyo-2/",
+    "https://k5-tokyo.com/en/about/",
+    "https://www.karimoku-case.com/case_studies/azabu-residence/",
+    "https://normcph.com/project/azabu-residence/",
+    "https://www.ariakecollection.com/products/rikyu-sideboard-2/",
+    "https://ariake-jp.com/products/rikyu-sideboard",
+    "https://www.fredericia.com/product/trinidad-3398",
+    "https://www.ariakecollection.com/products/sake-table/",
+    "https://www.mplus.org.hk/en/collection/objects/murai-stool-2016452/",
+    "https://www.ariakecollection.com/products/taruki-collection/",
+    "https://www.ariakecollection.com/products/nao-cabinet/",
+    "https://www.karimoku-case.com/furniture/n-dc01/",
+    "https://finnjuhl.com/collection/storage-shelving/sideboard",
+    "https://doi.org/10.3390/ijerph20146351",
+    "https://pubmed.ncbi.nlm.nih.gov/37510583/",
+    "https://doi.org/10.1016/j.jenvp.2023.102059",
+    "https://doi.org/10.1177/1420326X20927437",
+    "https://doi.org/10.1016/j.buildenv.2025.114188",
+    "https://doi.org/10.3390/ijerph14070801",
+    "https://doi.org/10.3390/ijerph14070773",
+    "https://normcph.com/project/soft-minimal-2/",
+    "https://www.sciencedirect.com/science/article/pii/S0272494421001213",
+    "https://www.sciencedirect.com/science/article/pii/S0010945220300332",
+    "https://doi.org/10.1177/0146167209352864",
+    "https://www.sciencedirect.com/science/article/pii/S0272494416300159",
+    "https://pubmed.ncbi.nlm.nih.gov/35621429/",
+    "https://doi.org/10.1016/j.jenvp.2025.102672",
+    "https://doi.org/10.25039/PS.b2twa77g",
+    "https://ankerbak.com/design/rocking-nest-chair",
+    "https://miyazakichair.com/portfolio-item/kumo/",
+    "https://ankerbak.com/design/gaze-high-back-chair",
+    "https://takumikohgei.com/product/gaze-personal-highback-chair/",
+    "https://www.artek.fi/en/news/artek-hender-scheme",
+    "https://shop.artek.fi/products/artek-hender-scheme-stool-60",
+    "https://www.artek.fi/2ndcycle/en/about",
+    "https://www.karimoku.co.jp/repair/jirei_chair.html",
+    "https://www.karimoku.co.jp/repair/jirei_sofa.html",
+    "https://www.karimoku.co.jp/maintenance/",
+    "https://nikari.fi/nikaris-maintenance-service-wooden-furniture-care/",
+    "https://nikari.fi/giving-furniture-a-longer-life/",
+    "https://taktcph.com/spare-parts/",
+    "https://shop.artek.fi/collections/forest-collection",
+    "https://www.artek.fi/en/company/designers/formafantasma",
+    "https://www.ngv.vic.gov.au/exhibition/plant-life/",
+    "https://doi.org/10.1111/jiec.13284",
+    "https://doi.org/10.1007/s10098-024-02915-x",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12015272/",
+    "https://commons.wikimedia.org/wiki/File:Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+    "https://creativecommons.org/publicdomain/zero/1.0/",
+    "https://commons.wikimedia.org/wiki/File:Sauna_ladle_and_bucket.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sauna_ladle_and_bucket.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://commons.wikimedia.org/wiki/File:Takayama,_Part_II_-_Takayama6392.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/16/Takayama%2C_Part_II_-_Takayama6392.jpg",
+    "https://commons.wikimedia.org/wiki/File:Finn_Juhls_FJ-sk%C3%A6nk_(1955).JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/9/96/Finn_Juhls_FJ-sk%C3%A6nk_%281955%29.JPG",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://www.mdpi.com/1660-4601/20/14/6351",
+    "https://mdpi-res.com/ijerph/ijerph-20-06351/article_deploy/html/images/ijerph-20-06351-g002-550.jpg",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://www.mdpi.com/1660-4601/14/7/773",
+    "https://mdpi-res.com/ijerph/ijerph-14-00773/article_deploy/html/images/ijerph-14-00773-g003-550.jpg"
   ],
   "image_references": {
     "75804905e5fc1358": {
@@ -3852,8 +3976,11 @@
     "numbered_sections_expected": 131,
     "roadmap_sections": 5,
     "original_numbered_sections": 131,
-    "new_numbered_sections_published": 26,
-    "total_numbered_sections_assigned": 157
+    "new_numbered_sections_published": 25,
+    "total_numbered_sections_assigned": 156,
+    "retired_numbered_sections": 26,
+    "retired_sections_preserved_in_history": 26,
+    "note": "131 original numbered research sections, including historical archive records, and 25 new numbered research sections. D01–D26 are preserved in the previous edition."
   },
   "additional_visual_references": [
     {
@@ -3903,6 +4030,1030 @@
     }
   ],
   "new_research": {
+    "supplement": "Contemporary Japandi, interiors, design, human experience and longevity",
+    "published_sections": [
+      {
+        "id": "E01",
+        "title": "FIN/JPN: cultural exchange through everyday practices",
+        "anchor": "part-21.html#e01"
+      },
+      {
+        "id": "E02",
+        "title": "ColoRing: reinterpretation of a classic",
+        "anchor": "part-21.html#e02"
+      },
+      {
+        "id": "E03",
+        "title": "Inoda+Sveje: continuity through change",
+        "anchor": "part-21.html#e03"
+      },
+      {
+        "id": "E04",
+        "title": "Koshido and Ita: context and portability",
+        "anchor": "part-21.html#e04"
+      },
+      {
+        "id": "E05",
+        "title": "Akademia: the evolution of a design family",
+        "anchor": "part-21.html#e05"
+      },
+      {
+        "id": "E06",
+        "title": "Four cases and their evidence",
+        "anchor": "part-22.html#e06"
+      },
+      {
+        "id": "E07",
+        "title": "Translating an architectural relationship into furniture",
+        "anchor": "part-22.html#e07"
+      },
+      {
+        "id": "E08",
+        "title": "Cabinetry as an architectural background",
+        "anchor": "part-22.html#e08"
+      },
+      {
+        "id": "E09",
+        "title": "Permeable boundaries",
+        "anchor": "part-22.html#e09"
+      },
+      {
+        "id": "E10",
+        "title": "Light as an organizing relationship",
+        "anchor": "part-22.html#e10"
+      },
+      {
+        "id": "E11",
+        "title": "Distinguishing evidence from interpretation",
+        "anchor": "part-23.html#e11"
+      },
+      {
+        "id": "E12",
+        "title": "A comparative vocabulary of visual relationships",
+        "anchor": "part-23.html#e12"
+      },
+      {
+        "id": "E13",
+        "title": "Transparency, filtering and the ownership of objects",
+        "anchor": "part-23.html#e13"
+      },
+      {
+        "id": "E14",
+        "title": "Composition across time and scale",
+        "anchor": "part-23.html#e14"
+      },
+      {
+        "id": "E15",
+        "title": "Conceptual design review",
+        "anchor": "part-23.html#e15"
+      },
+      {
+        "id": "E16",
+        "title": "Visual exposure to wood: what the experiments establish",
+        "anchor": "part-24.html#e16"
+      },
+      {
+        "id": "E17",
+        "title": "Tactile materials and furniture finishes",
+        "anchor": "part-24.html#e17"
+      },
+      {
+        "id": "E18",
+        "title": "Complexity, possessions and psychological home",
+        "anchor": "part-24.html#e18"
+      },
+      {
+        "id": "E19",
+        "title": "Light and temporal experience",
+        "anchor": "part-24.html#e19"
+      },
+      {
+        "id": "E20",
+        "title": "Dignity, comfort and human diversity",
+        "anchor": "part-24.html#e20"
+      },
+      {
+        "id": "E21",
+        "title": "Material aging as a collaborative design subject",
+        "anchor": "part-25.html#e21"
+      },
+      {
+        "id": "E22",
+        "title": "Resale, repair and continuing ownership",
+        "anchor": "part-25.html#e22"
+      },
+      {
+        "id": "E23",
+        "title": "Natural variation and material selection",
+        "anchor": "part-25.html#e23"
+      },
+      {
+        "id": "E24",
+        "title": "Environmental impact and actual service life",
+        "anchor": "part-25.html#e24"
+      },
+      {
+        "id": "E25",
+        "title": "A concluding philosophy of design and ownership",
+        "anchor": "part-25.html#e25"
+      }
+    ],
+    "sources": [
+      {
+        "id": "P21-S1",
+        "part": 21,
+        "title": "Kiulu Bench: from bathhouse to sauna, and beyond",
+        "url": "https://www.artek.fi/en/stories/kiulu-bench-from-bathhouse-to-sauna-and-beyond",
+        "links": [
+          {
+            "title": "Kiulu Bench: from bathhouse to sauna, and beyond",
+            "url": "https://www.artek.fi/en/stories/kiulu-bench-from-bathhouse-to-sauna-and-beyond"
+          }
+        ],
+        "anchor": "part-21.html#s1"
+      },
+      {
+        "id": "P21-S2",
+        "part": 21,
+        "title": "FIN/JPN Friendship Collection",
+        "url": "https://www.artek.fi/en/collections/fin-jpn-friendship-collection",
+        "links": [
+          {
+            "title": "FIN/JPN Friendship Collection",
+            "url": "https://www.artek.fi/en/collections/fin-jpn-friendship-collection"
+          }
+        ],
+        "anchor": "part-21.html#s2"
+      },
+      {
+        "id": "P21-S3",
+        "part": 21,
+        "title": "Jo Nagasaka’s ColoRing meets Artek classics",
+        "url": "https://www.artek.fi/en/stories/jo-nagasakas-coloring-meets-artek-classics-as-part-of-the-fin-jpn-friendship-collection",
+        "links": [
+          {
+            "title": "Jo Nagasaka’s ColoRing meets Artek classics",
+            "url": "https://www.artek.fi/en/stories/jo-nagasakas-coloring-meets-artek-classics-as-part-of-the-fin-jpn-friendship-collection"
+          }
+        ],
+        "anchor": "part-21.html#s3"
+      },
+      {
+        "id": "P21-S4",
+        "part": 21,
+        "title": "DC09",
+        "url": "https://miyazakichair.com/portfolio-item/dc09/",
+        "links": [
+          {
+            "title": "DC09",
+            "url": "https://miyazakichair.com/portfolio-item/dc09/"
+          }
+        ],
+        "anchor": "part-21.html#s4"
+      },
+      {
+        "id": "P21-S5",
+        "part": 21,
+        "title": "2024 DC11 design and development record",
+        "url": "https://miyazakiisu.co.jp/en/",
+        "links": [
+          {
+            "title": "2024 DC11 design and development record",
+            "url": "https://miyazakiisu.co.jp/en/"
+          }
+        ],
+        "anchor": "part-21.html#s5"
+      },
+      {
+        "id": "P21-S6",
+        "part": 21,
+        "title": "DC11",
+        "url": "https://miyazakichair.com/portfolio-item/dc11/",
+        "links": [
+          {
+            "title": "DC11",
+            "url": "https://miyazakichair.com/portfolio-item/dc11/"
+          },
+          {
+            "title": "DC11 with wooden back",
+            "url": "https://miyazakichair.com/portfolio-item/dc11-wooden-back/"
+          }
+        ],
+        "anchor": "part-21.html#s6"
+      },
+      {
+        "id": "P21-S7",
+        "part": 21,
+        "title": "Garde Hvalsøe: Koshido Cabinet",
+        "url": "https://www.oeo.dk/work/the-koshido-cabinet",
+        "links": [
+          {
+            "title": "Garde Hvalsøe: Koshido Cabinet",
+            "url": "https://www.oeo.dk/work/the-koshido-cabinet"
+          }
+        ],
+        "anchor": "part-21.html#s7"
+      },
+      {
+        "id": "P21-S8",
+        "part": 21,
+        "title": "&Tradition: Ita Dining Table & Bench",
+        "url": "https://www.oeo.dk/work/ita-dining-table-and-bench",
+        "links": [
+          {
+            "title": "&Tradition: Ita Dining Table & Bench",
+            "url": "https://www.oeo.dk/work/ita-dining-table-and-bench"
+          }
+        ],
+        "anchor": "part-21.html#s8"
+      },
+      {
+        "id": "P21-S9",
+        "part": 21,
+        "title": "Ita collection product family",
+        "url": "https://www.andtradition.com/products?family=ita",
+        "links": [
+          {
+            "title": "Ita collection product family",
+            "url": "https://www.andtradition.com/products?family=ita"
+          }
+        ],
+        "anchor": "part-21.html#s9"
+      },
+      {
+        "id": "P21-S10",
+        "part": 21,
+        "title": "Akademia",
+        "url": "https://nikari.fi/products/chairs%2Clinea-collection/linea-akademia/",
+        "links": [
+          {
+            "title": "Akademia",
+            "url": "https://nikari.fi/products/chairs%2Clinea-collection/linea-akademia/"
+          }
+        ],
+        "anchor": "part-21.html#s10"
+      },
+      {
+        "id": "P21-S11",
+        "part": 21,
+        "title": "Akademia Lounge Chair",
+        "url": "https://nikari.fi/products/linea-collection%2Clounge-chair-sofas/akademia-lounge-chair/",
+        "links": [
+          {
+            "title": "Akademia Lounge Chair",
+            "url": "https://nikari.fi/products/linea-collection%2Clounge-chair-sofas/akademia-lounge-chair/"
+          }
+        ],
+        "anchor": "part-21.html#s11"
+      },
+      {
+        "id": "P22-S1",
+        "part": 22,
+        "title": "N–CT01 coffee table",
+        "url": "https://www.karimoku-case.com/furniture/n-ct01/",
+        "links": [
+          {
+            "title": "N–CT01 coffee table",
+            "url": "https://www.karimoku-case.com/furniture/n-ct01/"
+          }
+        ],
+        "anchor": "part-22.html#s1"
+      },
+      {
+        "id": "P22-S2",
+        "part": 22,
+        "title": "Kinuta Terrace",
+        "url": "https://normcph.com/project/kinuta-terrace/",
+        "links": [
+          {
+            "title": "Kinuta Terrace",
+            "url": "https://normcph.com/project/kinuta-terrace/"
+          }
+        ],
+        "anchor": "part-22.html#s2"
+      },
+      {
+        "id": "P22-S3",
+        "part": 22,
+        "title": "Case 01: Kinuta Terrace",
+        "url": "https://www.karimoku-case.com/case_studies/kinuta-project/",
+        "links": [
+          {
+            "title": "Case 01: Kinuta Terrace",
+            "url": "https://www.karimoku-case.com/case_studies/kinuta-project/"
+          }
+        ],
+        "anchor": "part-22.html#s3"
+      },
+      {
+        "id": "P22-S4",
+        "part": 22,
+        "title": "N–S01 sofa",
+        "url": "https://www.karimoku-case.com/furniture/n-s01/",
+        "links": [
+          {
+            "title": "N–S01 sofa",
+            "url": "https://www.karimoku-case.com/furniture/n-s01/"
+          }
+        ],
+        "anchor": "part-22.html#s4"
+      },
+      {
+        "id": "P22-S5",
+        "part": 22,
+        "title": "Archipelago House",
+        "url": "https://normcph.com/project/archipelago-house/",
+        "links": [
+          {
+            "title": "Archipelago House",
+            "url": "https://normcph.com/project/archipelago-house/"
+          }
+        ],
+        "anchor": "part-22.html#s5"
+      },
+      {
+        "id": "P22-S6",
+        "part": 22,
+        "title": "N-PL01 Pendant Lamp",
+        "url": "https://normcph.com/project/n-pl01-pendant-lamp/",
+        "links": [
+          {
+            "title": "N-PL01 Pendant Lamp",
+            "url": "https://normcph.com/project/n-pl01-pendant-lamp/"
+          }
+        ],
+        "anchor": "part-22.html#s6"
+      },
+      {
+        "id": "P22-S7",
+        "part": 22,
+        "title": "Case 03: Archipelago House",
+        "url": "https://www.karimoku-case.com/case_studies/archipelago-house/",
+        "links": [
+          {
+            "title": "Case 03: Archipelago House",
+            "url": "https://www.karimoku-case.com/case_studies/archipelago-house/"
+          }
+        ],
+        "anchor": "part-22.html#s7"
+      },
+      {
+        "id": "P22-S8",
+        "part": 22,
+        "title": "K5 Tokyo",
+        "url": "https://www.claessonkoivistorune.se/projects/k5-tokyo-2/",
+        "links": [
+          {
+            "title": "K5 Tokyo",
+            "url": "https://www.claessonkoivistorune.se/projects/k5-tokyo-2/"
+          }
+        ],
+        "anchor": "part-22.html#s8"
+      },
+      {
+        "id": "P22-S9",
+        "part": 22,
+        "title": "K5 Story",
+        "url": "https://k5-tokyo.com/en/about/",
+        "links": [
+          {
+            "title": "K5 Story",
+            "url": "https://k5-tokyo.com/en/about/"
+          }
+        ],
+        "anchor": "part-22.html#s9"
+      },
+      {
+        "id": "P22-S10",
+        "part": 22,
+        "title": "Case 04: Azabu Residence",
+        "url": "https://www.karimoku-case.com/case_studies/azabu-residence/",
+        "links": [
+          {
+            "title": "Case 04: Azabu Residence",
+            "url": "https://www.karimoku-case.com/case_studies/azabu-residence/"
+          }
+        ],
+        "anchor": "part-22.html#s10"
+      },
+      {
+        "id": "P22-S11",
+        "part": 22,
+        "title": "Azabu Residence",
+        "url": "https://normcph.com/project/azabu-residence/",
+        "links": [
+          {
+            "title": "Azabu Residence",
+            "url": "https://normcph.com/project/azabu-residence/"
+          }
+        ],
+        "anchor": "part-22.html#s11"
+      },
+      {
+        "id": "P23-S1",
+        "part": 23,
+        "title": "Rikyu Sideboard and TV Console",
+        "url": "https://www.ariakecollection.com/products/rikyu-sideboard-2/",
+        "links": [
+          {
+            "title": "Rikyu Sideboard and TV Console",
+            "url": "https://www.ariakecollection.com/products/rikyu-sideboard-2/"
+          },
+          {
+            "title": "Japanese product description",
+            "url": "https://ariake-jp.com/products/rikyu-sideboard"
+          }
+        ],
+        "anchor": "part-23.html#s1"
+      },
+      {
+        "id": "P23-S2",
+        "part": 23,
+        "title": "Japan Chair",
+        "url": "https://finnjuhl.com/collection/lounge-chairs/japan-chair",
+        "links": [
+          {
+            "title": "Japan Chair",
+            "url": "https://finnjuhl.com/collection/lounge-chairs/japan-chair"
+          }
+        ],
+        "anchor": "part-23.html#s2"
+      },
+      {
+        "id": "P23-S3",
+        "part": 23,
+        "title": "N–CT01",
+        "url": "https://www.karimoku-case.com/furniture/n-ct01/",
+        "links": [
+          {
+            "title": "N–CT01",
+            "url": "https://www.karimoku-case.com/furniture/n-ct01/"
+          }
+        ],
+        "anchor": "part-23.html#s3"
+      },
+      {
+        "id": "P23-S4",
+        "part": 23,
+        "title": "Learning from Japan",
+        "url": "https://designmuseum.dk/en/exhibition/learning-from-japan/",
+        "links": [
+          {
+            "title": "Learning from Japan",
+            "url": "https://designmuseum.dk/en/exhibition/learning-from-japan/"
+          }
+        ],
+        "anchor": "part-23.html#s4"
+      },
+      {
+        "id": "P23-S5",
+        "part": 23,
+        "title": "Trinidad Chair, model 3398",
+        "url": "https://www.fredericia.com/product/trinidad-3398",
+        "links": [
+          {
+            "title": "Trinidad Chair, model 3398",
+            "url": "https://www.fredericia.com/product/trinidad-3398"
+          }
+        ],
+        "anchor": "part-23.html#s5"
+      },
+      {
+        "id": "P23-S6",
+        "part": 23,
+        "title": "Sake Table",
+        "url": "https://www.ariakecollection.com/products/sake-table/",
+        "links": [
+          {
+            "title": "Sake Table",
+            "url": "https://www.ariakecollection.com/products/sake-table/"
+          }
+        ],
+        "anchor": "part-23.html#s6"
+      },
+      {
+        "id": "P23-S7",
+        "part": 23,
+        "title": "Murai Stool, 1961",
+        "url": "https://www.mplus.org.hk/en/collection/objects/murai-stool-2016452/",
+        "links": [
+          {
+            "title": "Murai Stool, 1961",
+            "url": "https://www.mplus.org.hk/en/collection/objects/murai-stool-2016452/"
+          }
+        ],
+        "anchor": "part-23.html#s7"
+      },
+      {
+        "id": "P23-S8",
+        "part": 23,
+        "title": "Taruki Collection",
+        "url": "https://www.ariakecollection.com/products/taruki-collection/",
+        "links": [
+          {
+            "title": "Taruki Collection",
+            "url": "https://www.ariakecollection.com/products/taruki-collection/"
+          }
+        ],
+        "anchor": "part-23.html#s8"
+      },
+      {
+        "id": "P23-S9",
+        "part": 23,
+        "title": "Nao Cabinet",
+        "url": "https://www.ariakecollection.com/products/nao-cabinet/",
+        "links": [
+          {
+            "title": "Nao Cabinet",
+            "url": "https://www.ariakecollection.com/products/nao-cabinet/"
+          }
+        ],
+        "anchor": "part-23.html#s9"
+      },
+      {
+        "id": "P23-S10",
+        "part": 23,
+        "title": "N–DC01",
+        "url": "https://www.karimoku-case.com/furniture/n-dc01/",
+        "links": [
+          {
+            "title": "N–DC01",
+            "url": "https://www.karimoku-case.com/furniture/n-dc01/"
+          }
+        ],
+        "anchor": "part-23.html#s10"
+      },
+      {
+        "id": "P23-S11",
+        "part": 23,
+        "title": "Jo Nagasaka's ColoRing meets Artek classics",
+        "url": "https://www.artek.fi/en/stories/jo-nagasakas-coloring-meets-artek-classics-as-part-of-the-fin-jpn-friendship-collection",
+        "links": [
+          {
+            "title": "Jo Nagasaka's ColoRing meets Artek classics",
+            "url": "https://www.artek.fi/en/stories/jo-nagasakas-coloring-meets-artek-classics-as-part-of-the-fin-jpn-friendship-collection"
+          }
+        ],
+        "anchor": "part-23.html#s11"
+      },
+      {
+        "id": "P23-S12",
+        "part": 23,
+        "title": "Sideboard",
+        "url": "https://finnjuhl.com/collection/storage-shelving/sideboard",
+        "links": [
+          {
+            "title": "Sideboard",
+            "url": "https://finnjuhl.com/collection/storage-shelving/sideboard"
+          }
+        ],
+        "anchor": "part-23.html#s12"
+      },
+      {
+        "id": "P24-S1",
+        "part": 24,
+        "title": "Physiological Effects of Visual Stimulation by a Japanese Low Wooden Table: A Crossover Field Experiment (2023)",
+        "url": "https://doi.org/10.3390/ijerph20146351",
+        "links": [
+          {
+            "title": "Physiological Effects of Visual Stimulation by a Japanese Low Wooden Table: A Crossover Field Experiment (2023)",
+            "url": "https://doi.org/10.3390/ijerph20146351"
+          },
+          {
+            "title": "PubMed record",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37510583/"
+          }
+        ],
+        "anchor": "part-24.html#s1"
+      },
+      {
+        "id": "P24-S2",
+        "part": 24,
+        "title": "Psychological and physiological effects of a wooden office room on human well-being: Results from a randomized controlled trial (2023)",
+        "url": "https://doi.org/10.1016/j.jenvp.2023.102059",
+        "links": [
+          {
+            "title": "Psychological and physiological effects of a wooden office room on human well-being: Results from a randomized controlled trial (2023)",
+            "url": "https://doi.org/10.1016/j.jenvp.2023.102059"
+          }
+        ],
+        "anchor": "part-24.html#s2"
+      },
+      {
+        "id": "P24-S3",
+        "part": 24,
+        "title": "Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance: A systematic review of randomized trials",
+        "url": "https://doi.org/10.1177/1420326X20927437",
+        "links": [
+          {
+            "title": "Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance: A systematic review of randomized trials",
+            "url": "https://doi.org/10.1177/1420326X20927437"
+          }
+        ],
+        "anchor": "part-24.html#s3"
+      },
+      {
+        "id": "P24-S4",
+        "part": 24,
+        "title": "Psychophysiological responses to indoor wood use: A systematic literature review of indicators, methods, and research trends (2026)",
+        "url": "https://doi.org/10.1016/j.buildenv.2025.114188",
+        "links": [
+          {
+            "title": "Psychophysiological responses to indoor wood use: A systematic literature review of indicators, methods, and research trends (2026)",
+            "url": "https://doi.org/10.1016/j.buildenv.2025.114188"
+          }
+        ],
+        "anchor": "part-24.html#s4"
+      },
+      {
+        "id": "P24-S5",
+        "part": 24,
+        "title": "Azabu Residence",
+        "url": "https://normcph.com/project/azabu-residence/",
+        "links": [
+          {
+            "title": "Azabu Residence",
+            "url": "https://normcph.com/project/azabu-residence/"
+          }
+        ],
+        "anchor": "part-24.html#s5"
+      },
+      {
+        "id": "P24-S6",
+        "part": 24,
+        "title": "Physiological Effects of Touching Wood (2017)",
+        "url": "https://doi.org/10.3390/ijerph14070801",
+        "links": [
+          {
+            "title": "Physiological Effects of Touching Wood (2017)",
+            "url": "https://doi.org/10.3390/ijerph14070801"
+          }
+        ],
+        "anchor": "part-24.html#s6"
+      },
+      {
+        "id": "P24-S7",
+        "part": 24,
+        "title": "Physiological Effects of Touching Coated Wood (2017)",
+        "url": "https://doi.org/10.3390/ijerph14070773",
+        "links": [
+          {
+            "title": "Physiological Effects of Touching Coated Wood (2017)",
+            "url": "https://doi.org/10.3390/ijerph14070773"
+          }
+        ],
+        "anchor": "part-24.html#s7"
+      },
+      {
+        "id": "P24-S8",
+        "part": 24,
+        "title": "Soft Minimal: A Sensory Approach to Architecture and Design",
+        "url": "https://normcph.com/project/soft-minimal-2/",
+        "links": [
+          {
+            "title": "Soft Minimal: A Sensory Approach to Architecture and Design",
+            "url": "https://normcph.com/project/soft-minimal-2/"
+          }
+        ],
+        "anchor": "part-24.html#s8"
+      },
+      {
+        "id": "P24-S9",
+        "part": 24,
+        "title": "Individual differences in preference for architectural interiors (2021)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272494421001213",
+        "links": [
+          {
+            "title": "Individual differences in preference for architectural interiors (2021)",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0272494421001213"
+          }
+        ],
+        "anchor": "part-24.html#s9"
+      },
+      {
+        "id": "P24-S10",
+        "part": 24,
+        "title": "Psychological and neural responses to architectural interiors (2020)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0010945220300332",
+        "links": [
+          {
+            "title": "Psychological and neural responses to architectural interiors (2020)",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0010945220300332"
+          }
+        ],
+        "anchor": "part-24.html#s10"
+      },
+      {
+        "id": "P24-S11",
+        "part": 24,
+        "title": "No place like home: Home tours correlate with daily patterns of mood and cortisol",
+        "url": "https://doi.org/10.1177/0146167209352864",
+        "links": [
+          {
+            "title": "No place like home: Home tours correlate with daily patterns of mood and cortisol",
+            "url": "https://doi.org/10.1177/0146167209352864"
+          }
+        ],
+        "anchor": "part-24.html#s11"
+      },
+      {
+        "id": "P24-S12",
+        "part": 24,
+        "title": "The dark side of home: Assessing possession ‘clutter’ on subjective well-being (2016)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272494416300159",
+        "links": [
+          {
+            "title": "The dark side of home: Assessing possession ‘clutter’ on subjective well-being (2016)",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0272494416300159"
+          }
+        ],
+        "anchor": "part-24.html#s12"
+      },
+      {
+        "id": "P24-S13",
+        "part": 24,
+        "title": "Older Adults and Clutter: Age Differences in Clutter Impact, Psychological Home, and Subjective Well-Being (2022)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35621429/",
+        "links": [
+          {
+            "title": "Older Adults and Clutter: Age Differences in Clutter Impact, Psychological Home, and Subjective Well-Being (2022)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35621429/"
+          }
+        ],
+        "anchor": "part-24.html#s13"
+      },
+      {
+        "id": "P24-S14",
+        "part": 24,
+        "title": "Home clutter and mental well-being: Exploring moderators and the mediating role of home beauty (2025)",
+        "url": "https://doi.org/10.1016/j.jenvp.2025.102672",
+        "links": [
+          {
+            "title": "Home clutter and mental well-being: Exploring moderators and the mediating role of home beauty (2025)",
+            "url": "https://doi.org/10.1016/j.jenvp.2025.102672"
+          }
+        ],
+        "anchor": "part-24.html#s14"
+      },
+      {
+        "id": "P24-S15",
+        "part": 24,
+        "title": "CIE Position Statement on Integrative Lighting: Recommending Proper Light at the Proper Time, 3rd ed. (2024)",
+        "url": "https://doi.org/10.25039/PS.b2twa77g",
+        "links": [
+          {
+            "title": "CIE Position Statement on Integrative Lighting: Recommending Proper Light at the Proper Time, 3rd ed. (2024)",
+            "url": "https://doi.org/10.25039/PS.b2twa77g"
+          }
+        ],
+        "anchor": "part-24.html#s15"
+      },
+      {
+        "id": "P24-S16",
+        "part": 24,
+        "title": "Rocking Nest Chair",
+        "url": "https://ankerbak.com/design/rocking-nest-chair",
+        "links": [
+          {
+            "title": "Rocking Nest Chair",
+            "url": "https://ankerbak.com/design/rocking-nest-chair"
+          }
+        ],
+        "anchor": "part-24.html#s16"
+      },
+      {
+        "id": "P24-S17",
+        "part": 24,
+        "title": "KUMO",
+        "url": "https://miyazakichair.com/portfolio-item/kumo/",
+        "links": [
+          {
+            "title": "KUMO",
+            "url": "https://miyazakichair.com/portfolio-item/kumo/"
+          }
+        ],
+        "anchor": "part-24.html#s17"
+      },
+      {
+        "id": "P24-S18",
+        "part": 24,
+        "title": "GAZE High-back Chair",
+        "url": "https://ankerbak.com/design/gaze-high-back-chair",
+        "links": [
+          {
+            "title": "GAZE High-back Chair",
+            "url": "https://ankerbak.com/design/gaze-high-back-chair"
+          },
+          {
+            "title": "Takumi Kohgei's product record",
+            "url": "https://takumikohgei.com/product/gaze-personal-highback-chair/"
+          }
+        ],
+        "anchor": "part-24.html#s18"
+      },
+      {
+        "id": "P25-S1",
+        "part": 25,
+        "title": "Artek + Hender Scheme",
+        "url": "https://www.artek.fi/en/news/artek-hender-scheme",
+        "links": [
+          {
+            "title": "Artek + Hender Scheme",
+            "url": "https://www.artek.fi/en/news/artek-hender-scheme"
+          }
+        ],
+        "anchor": "part-25.html#s1"
+      },
+      {
+        "id": "P25-S2",
+        "part": 25,
+        "title": "Artek + Hender Scheme Stool 60",
+        "url": "https://shop.artek.fi/products/artek-hender-scheme-stool-60",
+        "links": [
+          {
+            "title": "Artek + Hender Scheme Stool 60",
+            "url": "https://shop.artek.fi/products/artek-hender-scheme-stool-60"
+          }
+        ],
+        "anchor": "part-25.html#s2"
+      },
+      {
+        "id": "P25-S3",
+        "part": 25,
+        "title": "About Artek 2nd Cycle",
+        "url": "https://www.artek.fi/2ndcycle/en/about",
+        "links": [
+          {
+            "title": "About Artek 2nd Cycle",
+            "url": "https://www.artek.fi/2ndcycle/en/about"
+          }
+        ],
+        "anchor": "part-25.html#s3"
+      },
+      {
+        "id": "P25-S4",
+        "part": 25,
+        "title": "Repair examples: dining chairs",
+        "url": "https://www.karimoku.co.jp/repair/jirei_chair.html",
+        "links": [
+          {
+            "title": "Repair examples: dining chairs",
+            "url": "https://www.karimoku.co.jp/repair/jirei_chair.html"
+          }
+        ],
+        "anchor": "part-25.html#s4"
+      },
+      {
+        "id": "P25-S5",
+        "part": 25,
+        "title": "Repair examples: sofas",
+        "url": "https://www.karimoku.co.jp/repair/jirei_sofa.html",
+        "links": [
+          {
+            "title": "Repair examples: sofas",
+            "url": "https://www.karimoku.co.jp/repair/jirei_sofa.html"
+          }
+        ],
+        "anchor": "part-25.html#s5"
+      },
+      {
+        "id": "P25-S6",
+        "part": 25,
+        "title": "Repair and maintenance",
+        "url": "https://www.karimoku.co.jp/maintenance/",
+        "links": [
+          {
+            "title": "Repair and maintenance",
+            "url": "https://www.karimoku.co.jp/maintenance/"
+          }
+        ],
+        "anchor": "part-25.html#s6"
+      },
+      {
+        "id": "P25-S7",
+        "part": 25,
+        "title": "Nikari's Maintenance Service: Wooden Furniture Care",
+        "url": "https://nikari.fi/nikaris-maintenance-service-wooden-furniture-care/",
+        "links": [
+          {
+            "title": "Nikari's Maintenance Service: Wooden Furniture Care",
+            "url": "https://nikari.fi/nikaris-maintenance-service-wooden-furniture-care/"
+          },
+          {
+            "title": "Giving Furniture a Longer Life",
+            "url": "https://nikari.fi/giving-furniture-a-longer-life/"
+          }
+        ],
+        "anchor": "part-25.html#s7"
+      },
+      {
+        "id": "P25-S8",
+        "part": 25,
+        "title": "Spare parts",
+        "url": "https://taktcph.com/spare-parts/",
+        "links": [
+          {
+            "title": "Spare parts",
+            "url": "https://taktcph.com/spare-parts/"
+          }
+        ],
+        "anchor": "part-25.html#s8"
+      },
+      {
+        "id": "P25-S9",
+        "part": 25,
+        "title": "Forest Collection",
+        "url": "https://shop.artek.fi/collections/forest-collection",
+        "links": [
+          {
+            "title": "Forest Collection",
+            "url": "https://shop.artek.fi/collections/forest-collection"
+          }
+        ],
+        "anchor": "part-25.html#s9"
+      },
+      {
+        "id": "P25-S10",
+        "part": 25,
+        "title": "Formafantasma",
+        "url": "https://www.artek.fi/en/company/designers/formafantasma",
+        "links": [
+          {
+            "title": "Formafantasma",
+            "url": "https://www.artek.fi/en/company/designers/formafantasma"
+          }
+        ],
+        "anchor": "part-25.html#s10"
+      },
+      {
+        "id": "P25-S11",
+        "part": 25,
+        "title": "Plant Life: The Nature of Design",
+        "url": "https://www.ngv.vic.gov.au/exhibition/plant-life/",
+        "links": [
+          {
+            "title": "Plant Life: The Nature of Design",
+            "url": "https://www.ngv.vic.gov.au/exhibition/plant-life/"
+          }
+        ],
+        "anchor": "part-25.html#s11"
+      },
+      {
+        "id": "P25-S12",
+        "part": 25,
+        "title": "Evaluating the cascading-use of wood furniture: How value-retention processes can contribute to material efficiency and circularity",
+        "url": "https://doi.org/10.1111/jiec.13284",
+        "links": [
+          {
+            "title": "Evaluating the cascading-use of wood furniture: How value-retention processes can contribute to material efficiency and circularity",
+            "url": "https://doi.org/10.1111/jiec.13284"
+          }
+        ],
+        "anchor": "part-25.html#s12"
+      },
+      {
+        "id": "P25-S13",
+        "part": 25,
+        "title": "Life cycle assessment and circular practices in the woodworking sector: a systematic review",
+        "url": "https://doi.org/10.1007/s10098-024-02915-x",
+        "links": [
+          {
+            "title": "Life cycle assessment and circular practices in the woodworking sector: a systematic review",
+            "url": "https://doi.org/10.1007/s10098-024-02915-x"
+          }
+        ],
+        "anchor": "part-25.html#s13"
+      },
+      {
+        "id": "P25-S14",
+        "part": 25,
+        "title": "Comprehensive life cycle assessment of 25 furniture pieces across categories for sustainable design",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12015272/",
+        "links": [
+          {
+            "title": "Comprehensive life cycle assessment of 25 furniture pieces across categories for sustainable design",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12015272/"
+          }
+        ],
+        "anchor": "part-25.html#s14"
+      },
+      {
+        "id": "P25-S15",
+        "part": 25,
+        "title": "Learning from Japan",
+        "url": "https://designmuseum.dk/en/learning-from-japan/",
+        "links": [
+          {
+            "title": "Learning from Japan",
+            "url": "https://designmuseum.dk/en/learning-from-japan/"
+          }
+        ],
+        "anchor": "part-25.html#s15"
+      }
+    ],
+    "status": "Published in Parts 21–25"
+  },
+  "retired_research": {
     "supplement": "IV",
     "published_sections": [
       {
@@ -4173,6 +5324,7 @@
         "url": "https://www.blum.com/us/en/products/motion-technologies/tip-on-doors/overview/"
       }
     ],
-    "status": "Foundation published; dedicated component atlas and validation remain."
+    "status": "Retired from public series; complete original files preserved at Git commit ee9fb47cb93b775343d1e1817092bc035c6dfb76",
+    "previous_commit": "ee9fb47cb93b775343d1e1817092bc035c6dfb76"
   }
 }
