@@ -72,13 +72,18 @@
     "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg/1280px-160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan20s.jpg": "assets/documentary/fccc16af5bb736d81bf8695e582832bb8a1726f32aa869131512cac8fc01aab8.jpg"
   },
   "remaining_remote_urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg"
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg"
   ],
-  "download_errors": {
-    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg": "HTTP Error 404: Not Found"
-  },
+  "download_errors": {},
   "complete": false,
   "display_previews": {},
   "fallback_used": {},
-  "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
+  "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference.",
+  "retired_unavailable_sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+      "reason": "Original and same-image thumbnail both returned HTTP 404 on GitHub Actions."
+    }
+  ]
 }

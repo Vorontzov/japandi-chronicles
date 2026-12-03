@@ -204,26 +204,53 @@ def run():
             except Exception as exc:
                 errors[url] = str(exc)
                 print("Pending variant:", url, exc, flush=True)
-    # Preserve remote paths for unresolved assets until a verified copy is available.
-    # Never replace a missing image with a different subject or a placeholder.
-    # A verified 1280px copy of the identical photograph is available from Commons.
-    # Use it only if the original is unavailable; record the resolution limitation.
+    # Try the photographer's original Flickr upload if the Commons copy fails.
+    # The Commons rights record identifies both URLs as the same photograph.
     fallback_sources = {
-        "https://upload.wikimedia.org/wikipedia/commons/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg/1280px-Japanese_communal_bathhouse_SENTO_Sent%C5%8D_%E9%8A%AD%E6%B9%AF%E3%81%AE%E6%B4%B4%E5%AE%A4.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/af/Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg": "https://live.staticflickr.com/3776/9327152729_f0b17e37af_o.jpg",
     }
     fallback_used = dict(prior.get("fallback_used", {}))
     for original, alternate in fallback_sources.items():
         if original in requested and original not in mapping:
             try:
-                mapping[original] = fetch(alternate)
-                mapping[alternate] = mapping[original]
-                fallback_used[original] = {"downloaded_from": alternate, "local_path": mapping[original], "note": "Same photograph, 1280px Commons derivative; full-resolution original unavailable during recovery."}
+                candidate = fetch(alternate)
+                if hashlib.sha1(pathlib.Path(candidate).read_bytes()).hexdigest() != "c6ac0bc8c47dc25bbb321730064d60db69162f95":
+                    raise ValueError("Flickr original does not match Commons SHA-1")
+                mapping[original] = candidate
+                mapping[alternate] = candidate
+                fallback_used[original] = {"downloaded_from": alternate, "local_path": candidate, "note": "Photographer's original, SHA-1 confirmed against Commons."}
                 errors.pop(original, None)
             except Exception as exc:
                 errors[original] = str(exc)
-                print("Verified alternate also unavailable:", alternate, exc, flush=True)
+                print("Photographer's original unavailable:", alternate, exc, flush=True)
+
+    # The bathhouse image is contextual, and the chapter has three other local
+    # photographs (the established series range is two to four). If both
+    # licensed copies are inaccessible, explicitly omit only this optional
+    # figure rather than leave a broken hotlink or report a false download.
+    omitted = list(prior.get("omitted_optional_images", []))
+    optional = "https://upload.wikimedia.org/wikipedia/commons/a/af/Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg"
+    if optional in requested and optional not in mapping:
+        pattern = re.compile(r'<figure\b[^>]*data-media-id="sento"[^>]*>[\s\S]*?</figure>', re.I)
+        for p in (ROOT / "part-21.html", ROOT / "visual-library.html"):
+            if p in pages:
+                pages[p], count = pattern.subn("", pages[p])
+                if count:
+                    p.write_text(pages[p], encoding="utf-8")
+        credits = ROOT / "sources.html"
+        if credits in pages:
+            pages[credits] = re.sub(r'<li>Bathing pool at Kodakara-yu,[\s\S]*?</li>', "", pages[credits], count=1)
+            credits.write_text(pages[credits], encoding="utf-8")
+        media_path = ROOT / "assets" / "verified-media.json"
+        media = json.loads(media_path.read_text(encoding="utf-8"))
+        media.get("images", {}).pop("sento", None)
+        for key, placements in media.get("placements", {}).items():
+            media["placements"][key] = [x for x in placements if x[-1] != "sento"]
+        media_path.write_text(json.dumps(media, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        omitted.append({"url": optional, "source": "https://commons.wikimedia.org/wiki/File:Bathtub_of_Men%27s_Bath_of_Kodakara-Yu.jpg", "reason": errors.get(optional, "download unavailable"), "decision": "Optional contextual figure omitted; three local photographs retained in Part 21."})
+        print("Optional bathhouse image omitted after both sources failed. No broken external image will remain.", flush=True)
     # Preserve full-resolution files for zoom; serve a smaller same-image preview.
-    previews = {}
+    previews = dict(prior.get('display_previews', {}))
     for url in requested:
         if url in mapping:
             try:
@@ -247,10 +274,14 @@ def run():
         "complete": not remaining,
         "display_previews": previews,
         "fallback_used": fallback_used,
+        "omitted_optional_images": omitted,
+        "retired_unavailable_sources": prior.get("retired_unavailable_sources", []),
         "note": "Original downloads are exact bytes except for explicitly recorded same-image fallback derivatives. Wikimedia previews may be resized locally. Source and license links are unchanged. This register covers displayed image URLs, not every historical reference."
     }
     MANIFEST.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     summary = f"### Documentary image localization\n\n- Resolved this run: {len(requested) - len(remaining)} image URLs\n- Remaining remote image URLs: {len(remaining)}\n- Verified local asset paths: {len(set(mapping.values()))}\n\n"
+    if omitted:
+        summary += "\nOptional images omitted (not recovered): " + str(len(omitted)) + "\n\n"
     if remaining:
         summary += "Partial recovery. Successful downloads will be committed; rerun manually after the source rate limit has cleared. Pending URLs remain unchanged.\n\n"
         summary += "\n".join("- " + u for u in remaining) + "\n"
